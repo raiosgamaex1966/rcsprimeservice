@@ -1,0 +1,107 @@
+project_id = "xteihrloqvdgwcrpexrl"
+
+# Todas as Edge Functions usam autenticação customizada via _shared/auth.ts
+# (requireAuth valida JWT manualmente quando necessário).
+# Por isso, verify_jwt = false em TODAS as funções.
+
+[functions.accept-terms]
+verify_jwt = false
+
+[functions.account-status]
+verify_jwt = false
+
+[functions.admin-categories-delete]
+verify_jwt = false
+
+[functions.admin-categories-upsert]
+verify_jwt = false
+
+[functions.admin-professionals-feature]
+verify_jwt = false
+
+[functions.admin-professionals-list]
+verify_jwt = false
+
+[functions.admin-quotes-export]
+verify_jwt = false
+
+[functions.admin-quotes-list]
+verify_jwt = false
+
+[functions.admin-stats]
+verify_jwt = false
+
+[functions.categories-list]
+verify_jwt = false
+
+[functions.customers-create]
+verify_jwt = false
+
+[functions.customers-me]
+verify_jwt = false
+
+[functions.dashboard-stats]
+verify_jwt = false
+
+[functions.email-domain-check]
+verify_jwt = false
+
+[functions.jobs-create]
+verify_jwt = false
+
+[functions.jobs-list]
+verify_jwt = false
+
+[functions.professional-avatar-upload]
+verify_jwt = false
+
+[functions.professionals-get]
+verify_jwt = false
+
+[functions.professionals-list]
+verify_jwt = false
+
+[functions.professionals-me]
+verify_jwt = false
+
+[functions.professionals-upsert]
+verify_jwt = false
+
+[functions.profile-update]
+verify_jwt = false
+
+[functions.quote-get]
+verify_jwt = false
+
+[functions.quotes-create]
+verify_jwt = false
+
+[functions.quotes-list-mine]
+verify_jwt = false
+
+[functions.quotes-update-status]
+verify_jwt = false
+
+[functions.reviews-create]
+verify_jwt = false
+
+[functions.reviews-list]
+verify_jwt = false
+
+[functions.reviews-mine]
+verify_jwt = false
+
+[functions.signup-validate]
+verify_jwt = false
+
+[functions.users-deactivate]
+verify_jwt = false
+
+[functions.users-list]
+verify_jwt = false
+
+[functions.users-me]
+verify_jwt = false
+
+[functions.users-promote-admin]
+verify_jwt = false

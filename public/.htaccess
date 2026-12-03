@@ -1,0 +1,34 @@
+# Fallback SPA para hospedagem compartilhada (Apache).
+#
+# Copie este arquivo para dentro da subpasta junto com o conteúdo de `dist/`.
+# Ajuste a linha `RewriteBase` e a última `RewriteRule` se a subpasta tiver
+# outro nome.
+#
+# Exemplo: se você publica em https://meusite.com/meu-app/ deixe como está;
+# se for na raiz, troque por `RewriteBase /` e `RewriteRule . /index.html [L]`.
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /meu-app/
+
+  # Não reescreve arquivos/diretórios reais (assets, imagens, etc.)
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+
+  # Tudo o mais cai no index.html para o roteador client-side resolver.
+  RewriteRule . /meu-app/index.html [L]
+</IfModule>
+
+# Cache agressivo para assets versionados do Vite (hash no nome do arquivo).
+<IfModule mod_expires.c>
+  ExpiresActive On
+  <FilesMatch "\.(js|css|woff2?|ttf|otf|eot|svg|png|jpe?g|webp|avif|ico)$">
+    ExpiresDefault "access plus 1 year"
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(html)$">
+    ExpiresDefault "access plus 0 seconds"
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+  </FilesMatch>
+</IfModule>

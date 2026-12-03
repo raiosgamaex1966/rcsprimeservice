@@ -1,0 +1,733 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "remove": "Remove",
+    "close": "Close",
+    "back": "Back",
+    "loading": "Loading…",
+    "saving": "Saving…",
+    "creating": "Creating…",
+    "deleting": "Removing…",
+    "sending": "Sending…",
+    "error": "Something went wrong",
+    "success": "Operation completed successfully.",
+    "required": "Required",
+    "optional": "Optional",
+    "search": "Search",
+    "actions": "Actions",
+    "status": "Status",
+    "createdAt": "Created at",
+    "updatedAt": "Updated at",
+    "of": "of",
+    "showing": "Showing",
+    "perPage": "Per page:",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page",
+    "more": "More",
+    "yes": "Yes",
+    "no": "No",
+    "edit": "Edit",
+    "view": "View",
+    "discard": "Discard",
+    "create": "Create",
+    "update": "Update"
+  },
+  "language": {
+    "label": "Language",
+    "pt-BR": "Portuguese",
+    "en": "English",
+    "es": "Spanish",
+    "switcherAria": "Select language"
+  },
+  "theme": {
+    "toggleAria": "Toggle theme",
+    "appearance": "Appearance",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "nav": {
+    "navigation": "Navigation",
+    "administration": "Administration",
+    "dashboard": "Dashboard",
+    "items": "Items",
+    "search": "Find professionals",
+    "myProfessionalProfile": "My professional profile",
+    "customerSignup": "Customer signup",
+    "marketplace": "Marketplace",
+    "branding": "Branding",
+    "profile": "My profile",
+    "users": "Users",
+    "settings": "Settings",
+    "panel": "Panel",
+    "logout": "Sign out",
+    "openProfile": "Open profile of {{name}}",
+    "logoutAria": "Sign out of account",
+    "toggleSidebar": "Toggle sidebar"
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "homeAria": "Go to dashboard"
+  },
+  "auth": {
+    "heroHeadline": "The right pro for your home, just one click away.",
+    "heroSubheadline": "Verified handymen, electricians, plumbers and painters near you — message directly on WhatsApp, no hidden fees.",
+    "feature": {
+      "security": "Verified, well-rated professionals",
+      "modern": "Direct WhatsApp contact, no middlemen",
+      "multitenant": "Real reviews and free, no-commitment quotes"
+    },
+    "signIn": "Sign in",
+    "signingIn": "Signing in…",
+    "signUp": "Create account",
+    "creating": "Creating account…",
+    "createWorkspace": "Create free account",
+    "accessYourWorkspace": "Sign in to hire or offer services",
+    "freeSignup": "It's free and takes less than a minute",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full name",
+    "fullNamePlaceholder": "Mary Smith",
+    "emailPlaceholder": "you@email.com",
+    "forgotPassword": "Forgot my password",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "welcomeBack": "Welcome back!",
+    "workspaceCreated": "Account created! Welcome to RCS Prime ProService.",
+    "termsAccept": "I have read and agree to the <terms>Terms of Service</terms> and the <privacy>Privacy Policy</privacy>.",
+    "blockedPasswords": "Common or breached passwords are automatically blocked.",
+    "recoverPassword": "Recover password",
+    "recoverDescription": "Enter your account email. We'll send a secure link for you to create a new password.",
+    "recoverSent": "If an account with that email exists, we'll send a link to reset your password. Check your spam folder too.",
+    "sendLink": "Send link",
+    "emailSentTo": "Email sent to <strong>{{email}}</strong>",
+    "checkEmailReset": "Check your email to reset the password",
+    "resetTitle": "Reset password",
+    "resetSubtitle": "Create a new password to access your account",
+    "resetValidating": "Validating your link…",
+    "resetInvalid": "Invalid or expired link",
+    "resetInvalidDesc": "The password reset link is invalid or has expired. Request a new link from the login screen.",
+    "resetBackToLogin": "Back to login",
+    "newPassword": "New password",
+    "newPasswordPlaceholder": "Create a strong password",
+    "confirmNewPassword": "Confirm the new password",
+    "resetSubmit": "Reset password",
+    "resetCancel": "Cancel and back to login",
+    "resetDone": "Password updated!",
+    "resetRedirecting": "Redirecting to login…",
+    "resetSuccess": "Password reset successfully",
+    "registrationDisabledTitle": "Sign up unavailable",
+    "registrationDisabledDesc": "New account sign up is temporarily disabled by the administrator. If you already have an account, please sign in.",
+    "goToLogin": "Go to login",
+    "errors": {
+      "needEmail": "Enter your email",
+      "invalidEmail": "Enter a valid email",
+      "needName": "Enter your full name",
+      "passwordRequirements": "Your password does not meet all requirements",
+      "passwordMismatch": "Passwords do not match",
+      "captcha": "Solve the anti-bot challenge",
+      "needAcceptTerms": "You must accept the Terms and Privacy Policy",
+      "emailValidation": "Could not validate the email. Please try again.",
+      "domainNotAllowed": "Email domain not allowed.",
+      "validationFailed": "Validation failed",
+      "termsNotRecorded": "Account created, but we couldn't record terms acceptance. Please try again in settings.",
+      "passwordMinRules": "Your password does not meet the minimum requirements",
+      "deactivatedTitle": "Your account has been deactivated",
+      "deactivatedDesc": "You'll be redirected."
+    }
+  },
+  "password": {
+    "show": "Show password",
+    "hide": "Hide password",
+    "strengthWeak": "Weak",
+    "strengthMedium": "Medium",
+    "strengthStrong": "Strong",
+    "rules": {
+      "length": "Minimum 8 characters",
+      "uppercase": "1 uppercase letter (A-Z)",
+      "lowercase": "1 lowercase letter (a-z)",
+      "number": "1 number (0-9)",
+      "special": "1 special character (!@#$…)"
+    },
+    "confirmLabel": "Confirm your password",
+    "confirmPlaceholder": "Type the password again",
+    "match": "Passwords match",
+    "mismatch": "Don't match"
+  },
+  "humanCheck": {
+    "label": "I'm not a robot",
+    "hint": "Solve the addition to confirm you're not a bot.",
+    "challengeAria": "What is {{a}} plus {{b}}?",
+    "refresh": "Generate new challenge",
+    "success": "Confirmed — you're not a bot."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Overview of your RCS Prime ProService.",
+    "totalItems": "Total items",
+    "active": "Active",
+    "archived": "Archived",
+    "last7Days": "Last 7 days",
+    "globalMetrics": "Global metrics",
+    "globalMetricsDesc": "Consolidated view of the whole platform — visible only to global admins.",
+    "globalAdmin": "Global admin",
+    "workspaces": "RCS Prime ProService",
+    "activeUsers": "Active users",
+    "deactivatedUsers": "Deactivated",
+    "globalAdmins": "Global admins",
+    "welcome": "Welcome 👋",
+    "welcomeBody": "This is your isolated RCS Prime ProService. All operations go through Edge Functions with JWT verification and tenant isolation. Open <strong>Items</strong> in the sidebar to start creating records."
+  },
+  "items": {
+    "title": "Items",
+    "subtitle": "Manage records in your RCS Prime ProService.",
+    "new": "New item",
+    "edit": "Edit item",
+    "searchPlaceholder": "Search by title…",
+    "empty": "No items yet. Click <strong>New item</strong> to get started.",
+    "emptyMobile": "No items yet. Tap <strong>New item</strong> to get started.",
+    "columns": {
+      "title": "Title",
+      "status": "Status",
+      "createdAt": "Created at",
+      "actions": "Actions"
+    },
+    "status": {
+      "active": "Active",
+      "draft": "Draft",
+      "archived": "Archived"
+    },
+    "dialog": {
+      "newTitle": "New item",
+      "editTitle": "Edit item",
+      "newDesc": "Fill in the new item details.",
+      "editDesc": "Update the information below.",
+      "fieldTitle": "Title",
+      "fieldDescription": "Description",
+      "descPlaceholder": "Optional",
+      "fieldStatus": "Status",
+      "create": "Create",
+      "save": "Save",
+      "saving": "Saving…"
+    },
+    "delete": {
+      "title": "Remove item?",
+      "description": "This action cannot be undone. The item <strong>{{title}}</strong> will be permanently removed.",
+      "confirm": "Remove",
+      "removing": "Removing…"
+    },
+    "toasts": {
+      "titleRequired": "Title is required.",
+      "created": "Item created.",
+      "updated": "Item updated.",
+      "removed": "Item removed."
+    },
+    "editAria": "Edit {{title}}",
+    "deleteAria": "Delete {{title}}",
+    "pagination": {
+      "singular": "item",
+      "plural": "items"
+    }
+  },
+  "profile": {
+    "title": "My profile",
+    "subtitle": "Update your personal info and access credentials.",
+    "personalInfo": "Personal info",
+    "currentEmail": "Current email",
+    "newEmail": "New email",
+    "newEmailPlaceholder": "new@company.com",
+    "currentPassword": "Current password",
+    "passwordSection": "Change password",
+    "emailSection": "Email",
+    "saveName": "Save name",
+    "saveEmail": "Save email",
+    "savePassword": "Save password",
+    "noName": "No name",
+    "createdOn": "Account created on {{date}}",
+    "changePhoto": "Change photo",
+    "addPhoto": "Add photo",
+    "photoHint": "JPG, PNG or WebP — max 2 MB.",
+    "dangerZone": "Danger zone",
+    "deleteAccount": "Delete my account",
+    "deleteAccountTitle": "Permanently delete account",
+    "deleteAccountDesc": "This action removes your account and all your RCS Prime ProService data. It cannot be undone.",
+    "deleteConfirmEmail": "Type your email to confirm",
+    "deleteConfirmButton": "Delete permanently",
+    "toasts": {
+      "loadFailed": "Could not load your profile.",
+      "needName": "Enter your full name",
+      "nameTooLong": "Name too long (max 120 characters)",
+      "nameUpdated": "Name updated.",
+      "invalidFormat": "Invalid format. Use JPG, PNG or WebP.",
+      "imageTooLarge": "Image too large. Max size: 2 MB.",
+      "uploadFailed": "Failed to upload image.",
+      "photoUpdated": "Profile photo updated.",
+      "photoRemoved": "Photo removed.",
+      "invalidEmail": "Enter a valid email",
+      "needCurrentPwdEmail": "Enter your current password to confirm",
+      "emailUpdated": "Email updated. Check your inbox if a confirmation link is requested.",
+      "needCurrentPwd": "Enter your current password",
+      "newPwdRules": "The new password does not meet all requirements",
+      "confirmMismatch": "Confirmation does not match the new password",
+      "samePassword": "The new password must be different from the current one",
+      "passwordUpdated": "Password updated successfully.",
+      "noEmail": "Current email unavailable",
+      "emailMismatch": "The email entered does not match your account",
+      "accountDeleted": "Account deleted. See you soon."
+    }
+  },
+  "admin": {
+    "users": {
+      "title": "Users",
+      "subtitle": "Platform view — all users and RCS Prime ProService. Promote admins, deactivate or delete accounts.",
+      "searchPlaceholder": "Search by name or email…",
+      "total": "Total: <strong>{{count}}</strong> user(s)",
+      "you": "(you)",
+      "noUsers": "No users yet.",
+      "columns": {
+        "user": "User",
+        "workspace": "RCS Prime ProService",
+        "registeredAt": "Registered at",
+        "status": "Status",
+        "role": "Role",
+        "actions": "Actions"
+      },
+      "status": {
+        "active": "Active",
+        "deactivated": "Deactivated"
+      },
+      "role": {
+        "admin": "Admin",
+        "owner": "Owner"
+      },
+      "actions": {
+        "reactivate": "Reactivate account",
+        "deactivate": "Deactivate account",
+        "deletePerm": "Delete permanently",
+        "promote": "Promote",
+        "demote": "Remove admin",
+        "moreAria": "More actions",
+        "account": "Account"
+      },
+      "restricted": "Access restricted to global admins.",
+      "toasts": {
+        "promoted": "User promoted to admin.",
+        "demoted": "Admin removed.",
+        "deactivated": "User deactivated.",
+        "reactivated": "User reactivated.",
+        "deleted": "User permanently deleted.",
+        "confirmMismatch": "Confirmation doesn't match."
+      },
+      "dialogs": {
+        "promoteTitle": "Promote to global admin?",
+        "promoteDesc": "{{name}} will have access to every RCS Prime ProService on the platform.",
+        "demoteTitle": "Remove global admin?",
+        "demoteDesc": "{{name}} will lose global access but remain owner of their own RCS Prime ProService.",
+        "deactivateTitle": "Deactivate account?",
+        "deactivateDesc": "{{name}} will no longer be able to sign in. Data is preserved.",
+        "reactivateTitle": "Reactivate account?",
+        "reactivateDesc": "{{name}} will be able to sign in again.",
+        "deleteTitle": "Delete permanently?",
+        "deleteDesc": "Type <strong>{{email}}</strong> to confirm. This action cannot be undone.",
+        "reasonLabel": "Reason (optional, recorded in history)",
+        "reasonPlaceholder": "E.g.: terms violation, abuse, closing signups…",
+        "typeToConfirm": "Type the email to confirm",
+        "confirm": "Confirm"
+      },
+      "pagination": {
+        "singular": "user",
+        "plural": "users"
+      }
+    },
+    "settings": {
+      "title": "Settings",
+      "subtitle": "Global platform settings. Changes affect all RCS Prime ProService.",
+      "allowRegistration": "Allow new user sign up",
+      "allowRegistrationDesc": "When disabled, the sign up page is unavailable and new signup attempts are blocked by the server. Existing logins keep working normally.",
+      "lastUpdated": "Last updated: {{date}}",
+      "disabledWarning": "Sign up is <strong>disabled</strong>. Visitors at /signup will see a message that account creation is temporarily closed.",
+      "reasonLabel": "Reason for the next change (optional, recorded in history)",
+      "reasonPlaceholder": "E.g.: scheduled maintenance, abuse prevention, closing signups…",
+      "history": "Change history",
+      "totalSuffix": "({{count}} total)",
+      "columns": {
+        "when": "When",
+        "field": "Field",
+        "fromTo": "From → To",
+        "reason": "Reason",
+        "by": "By"
+      },
+      "noChanges": "No changes recorded yet.",
+      "backToUsers": "← Back to Users",
+      "toasts": {
+        "loadSettings": "Could not load settings.",
+        "loadHistory": "Could not load history.",
+        "forbidden": "Only global admins can change this setting.",
+        "updateFailed": "Failed to update setting.",
+        "enabled": "New user sign up enabled.",
+        "disabled": "New user sign up disabled."
+      },
+      "pagination": {
+        "singular": "change",
+        "plural": "changes"
+      }
+    }
+  },
+  "branding": {
+    "title": "Branding",
+    "badge": "White-label",
+    "subtitle": "Define your RCS Prime ProService identity. Changes apply immediately to every member of this RCS Prime ProService.",
+    "companyName": "Company name",
+    "companyPlaceholder": "E.g.: Acme Tech",
+    "primaryColor": "Primary color",
+    "pickColorAria": "Pick color",
+    "applyColorAria": "Apply color {{color}}",
+    "resetColor": "Restore default color",
+    "colorHint": "The preview on the side and the sidebar update live as you pick the color.",
+    "logoLabel": "Company logo",
+    "logoOptional": "(optional)",
+    "uploadLogo": "Upload logo",
+    "changeLogo": "Change logo",
+    "logoHint": "PNG, JPG, WebP or SVG, up to 1MB.",
+    "discard": "Discard",
+    "saveChanges": "Save changes",
+    "preview": "Live preview",
+    "primaryButton": "Primary button",
+    "secondaryButton": "Secondary",
+    "badgeLabel": "Badge",
+    "softBadge": "Soft",
+    "exampleLink": "Example link",
+    "activeHighlight": "Active state / highlight in brand color.",
+    "permissionDenied": "Only the <strong>owner</strong> of the RCS Prime ProService or a <strong>global admin</strong> can edit branding.",
+    "backToDashboard": "Back to dashboard",
+    "toasts": {
+      "permissionFailed": "Could not verify your permissions.",
+      "invalidFormat": "Invalid format. Use PNG, JPG, WebP or SVG.",
+      "imageTooLarge": "Image too large. Max: 1MB.",
+      "noWorkspace": "RCS Prime ProService not identified.",
+      "uploadFailed": "Failed to upload logo.",
+      "logoUploaded": "Logo uploaded. Click Save to apply.",
+      "nameRange": "Company name must be between 1 and 80 characters.",
+      "invalidColor": "Invalid color. Use the #RRGGBB format.",
+      "saveFailed": "Failed to save branding.",
+      "saved": "Branding saved."
+    }
+  },
+  "deactivated": {
+    "metaTitle": "Account deactivated",
+    "metaDesc": "Your account was deactivated by an administrator. Get in touch to restore access.",
+    "title": "Your account has been deactivated",
+    "body": "Access to your account has been suspended by a platform administrator. Active sessions were terminated and your RCS Prime ProService data is preserved.",
+    "loadingDetails": "Loading details…",
+    "reasonLabel": "Reason provided",
+    "nextSteps": "Next steps",
+    "step1": "Get in touch with a platform administrator.",
+    "step2": "Request reactivation describing the reason.",
+    "step3": "After reactivation, you'll be able to sign in again.",
+    "backToLogin": "Back to login"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The page you're looking for doesn't exist or has been moved.",
+    "backHome": "Back home"
+  },
+  "errorBoundary": {
+    "title": "Something went wrong",
+    "body": "An unexpected error occurred. Please try again.",
+    "tryAgain": "Try again",
+    "goHome": "Go home"
+  },
+  "cookies": {
+    "bannerAria": "Cookie notice",
+    "title": "Your privacy matters",
+    "description": "We use essential cookies for the site to work and, with your consent, optional cookies to analyze usage and personalize your experience. You can revoke consent at any time. Learn more in the <link>Privacy Policy</link>.",
+    "configure": "Configure",
+    "rejectOptional": "Reject optional",
+    "acceptAll": "Accept all",
+    "preferences": "Cookie preferences",
+    "preferencesDesc": "Choose which cookie categories you want to allow. You can change this decision at any time. Essential cookies are required for the system to work and cannot be disabled.",
+    "essential": "Essential",
+    "essentialDesc": "Required for login, security and basic navigation. Always on.",
+    "analytics": "Analytics",
+    "analyticsDesc": "Help us understand how the site is used to improve it (e.g. most visited pages).",
+    "marketing": "Marketing",
+    "marketingDesc": "Used to show more relevant ads on other sites (remarketing, pixels).",
+    "functional": "Functional",
+    "functionalDesc": "Remember your preferences (theme, language, layout) for a more convenient experience.",
+    "essentialsOnly": "Essential only",
+    "savePrefs": "Save preferences",
+    "configureCookies": "Configure cookies"
+  },
+  "privacy": {
+    "metaTitle": "Privacy Policy — RCS Prime ProService",
+    "metaDesc": "RCS Prime ProService's Privacy Policy: how we collect, use, store and protect your personal data.",
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: {{date}}",
+    "seeAlso": "See also the <link>Terms of Service</link>.",
+    "sections": {
+      "who": {
+        "title": "1. Who we are",
+        "body": "RCS Prime ProService is a multi-tenant SaaS platform. This Policy describes how we handle your personal data in compliance with LGPD and international practices such as GDPR."
+      },
+      "data": {
+        "title": "2. Data we collect",
+        "intro": "We only collect what is necessary to operate the Service:",
+        "registrationLabel": "Sign up",
+        "registration": "full name, email and password (stored securely in hashed form).",
+        "workspaceLabel": "RCS Prime ProService content",
+        "workspace": "items, descriptions and metadata you create inside the platform.",
+        "usageLabel": "Usage data",
+        "usage": "access logs, IP address, browser type and timestamps used for security and diagnostics.",
+        "cookiesLabel": "Essential cookies",
+        "cookies": "session tokens to keep you authenticated.",
+        "noSensitive": "We do not collect sensitive data or data from minors."
+      },
+      "usage": {
+        "title": "3. How we use your data",
+        "item1": "Operate, maintain and improve the platform;",
+        "item2": "Authenticate you and isolate your RCS Prime ProService from others;",
+        "item3": "Detect fraud, abuse and Terms violations;",
+        "item4": "Communicate important Service updates;",
+        "item5": "Comply with applicable legal, regulatory and judicial obligations."
+      },
+      "legal": {
+        "title": "4. Legal basis",
+        "intro": "Processing your data is based on:",
+        "contractLabel": "Contract performance",
+        "contract": "to provide the Service you signed up for;",
+        "interestLabel": "Legitimate interest",
+        "interest": "platform security and fraud prevention;",
+        "obligationLabel": "Legal obligation",
+        "obligation": "when required by law;",
+        "consentLabel": "Consent",
+        "consent": "when applicable and explicitly requested."
+      },
+      "sharing": {
+        "title": "5. Sharing with third parties",
+        "body": "We do not sell your data. We only share it with essential infrastructure providers (hosting, database, authentication, transactional email), acting as processors under confidentiality obligations. We may also disclose data in response to lawful court orders."
+      },
+      "security": {
+        "title": "6. Security",
+        "item1": "Passwords stored with strong hashing;",
+        "item2": "Encrypted communication via HTTPS/TLS for all traffic;",
+        "item3": "Tenant data isolation with Row-Level Security and server-side validation in backend functions;",
+        "item4": "Blocking breached passwords and disposable email providers;",
+        "item5": "Access logs, monitoring and immediate revocation of compromised sessions.",
+        "body": "Despite these controls, no system is 100% immune. In the event of an incident, affected users will be notified as required by law."
+      },
+      "retention": {
+        "title": "7. Data retention",
+        "body": "We keep your data while your account is active. After closure, data may be removed within up to 90 days, except where retention is required by law."
+      },
+      "rights": {
+        "title": "8. Your rights",
+        "intro": "You may request at any time:",
+        "item1": "Confirmation that processing exists;",
+        "item2": "Access, correction or portability of your data;",
+        "item3": "Anonymization, blocking or deletion of unnecessary data;",
+        "item4": "Withdrawal of consent, when applicable;",
+        "item5": "Information about who we share your data with.",
+        "body": "Requests can be sent through the support channel available in the platform."
+      },
+      "cookies": {
+        "title": "9. Cookies",
+        "body": "We only use strictly necessary cookies (session, authentication, preferences). We do not use advertising or third-party tracking cookies without explicit consent."
+      },
+      "transfer": {
+        "title": "10. International transfers",
+        "body": "Some infrastructure providers may store data outside your country. We ensure such transfers occur under adequate protection standards and/or appropriate contractual safeguards."
+      },
+      "changes": {
+        "title": "11. Changes to this Policy",
+        "body": "We may update this Policy. Significant changes will be communicated through the platform or by email. The current version will always be available on this page with the latest update date."
+      },
+      "contact": {
+        "title": "12. Contact",
+        "body": "If you have privacy questions or want to exercise your rights, contact us through the support channel available within the Service."
+      }
+    }
+  },
+  "terms": {
+    "metaTitle": "Terms of Service — RCS Prime ProService",
+    "metaDesc": "RCS Prime ProService's Terms of Service: usage rules, accounts, content, intellectual property, limitations and termination.",
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated: {{date}}",
+    "seeAlso": "See also the <link>Privacy Policy</link>.",
+    "sections": {
+      "acceptance": {
+        "title": "1. Acceptance of Terms",
+        "body": "By creating an account or using the RCS Prime ProService platform (the \"Service\"), you confirm that you have read, understood and fully agreed to these Terms of Service (the \"Terms\") and the <privacyLink>Privacy Policy</privacyLink>. If you do not agree, do not use the Service."
+      },
+      "service": {
+        "title": "2. Service description",
+        "body": "RCS Prime ProService is a multi-tenant SaaS platform that allows users to organize data in isolated panels, manage items and collaborate within their own environment. The Service is provided \"as is\" and may evolve, be updated or have features changed at any time."
+      },
+      "account": {
+        "title": "3. Registration and account",
+        "item1": "You must provide true, current and complete information during registration.",
+        "item2": "You are solely responsible for keeping your password confidential and for all activity under your account.",
+        "item3": "You must be at least 18 years old or have legal capacity to enter binding contracts.",
+        "item4": "Notify us immediately if your account is used without authorization."
+      },
+      "acceptableUse": {
+        "title": "4. Acceptable use",
+        "intro": "You agree NOT to use the Service to:",
+        "item1": "Violate laws, regulations or third-party rights;",
+        "item2": "Send spam, illegal, defamatory, offensive content, malware or malicious code;",
+        "item3": "Attempt to bypass security, authentication or tenant isolation controls;",
+        "item4": "Perform reverse engineering, mass scraping or overload the infrastructure;",
+        "item5": "Create fake, automated or fraudulent accounts."
+      },
+      "content": {
+        "title": "5. User content",
+        "body1": "You retain all rights over the data you submit to the Service (\"Content\"). By using the platform, you grant us a limited, non-exclusive and revocable license to store, process and display that Content solely to operate and provide the Service to you.",
+        "body2": "You are solely responsible for the legality, accuracy and suitability of the Content you submit."
+      },
+      "intellectual": {
+        "title": "6. Intellectual property",
+        "body": "All rights in the software, brand, design, source code and materials of RCS Prime ProService belong to their respective owners. These Terms do not grant any license to use our brand or intellectual property beyond what is necessary to use the Service."
+      },
+      "payments": {
+        "title": "7. Plans and payments",
+        "body": "RCS Prime ProService may offer free and paid plans. Any pricing, automatic renewals, refund policy and taxes will be disclosed at the time of purchase. Delays may suspend access until regularized."
+      },
+      "suspension": {
+        "title": "8. Suspension and termination",
+        "body": "We may suspend, deactivate or delete accounts that violate these Terms, with or without prior notice, especially in cases of fraud, abuse or risk to the platform. You may close your account at any time. After termination, data may be removed according to the Privacy Policy."
+      },
+      "liability": {
+        "title": "9. Limitation of liability",
+        "body": "To the fullest extent permitted by law, RCS Prime ProService is not liable for indirect damages, lost profits, data loss or Service interruptions. Total aggregate liability is limited to the amount effectively paid by you in the 12 months preceding the event."
+      },
+      "changes": {
+        "title": "10. Changes",
+        "body": "We may update these Terms from time to time. Relevant changes will be communicated through the platform or by email. Continued use after changes means acceptance of the new version."
+      },
+      "law": {
+        "title": "11. Governing law and venue",
+        "body": "These Terms are governed by the laws applicable to the Service operator. The competent venue of the Service owner shall apply to resolve disputes, waiving any other venue allowed by law."
+      },
+      "contact": {
+        "title": "12. Contact",
+        "body": "Questions about these Terms may be sent through the support channel available within the Service."
+      }
+    }
+  },
+  "pagination": {
+    "showingRange": "Showing <strong>{{from}}</strong>–<strong>{{to}}</strong> of <strong>{{total}}</strong> {{unit}}",
+    "noneFound": "No {{unit}} found",
+    "perPage": "Per page:",
+    "previous": "Previous",
+    "next": "Next",
+    "ariaNav": "Pagination",
+    "ariaPrev": "Previous page",
+    "ariaNext": "Next page",
+    "ariaGoTo": "Go to page {{page}}",
+    "ariaPerPage": "Items per page"
+  },
+  "errors": {
+    "unknown": "Something went wrong. Please try again.",
+    "legacy": "{{raw}}",
+    "emptyResponse": "Empty response from the server.",
+    "server": {
+      "misconfiguration": "Server misconfiguration. Please try again later."
+    },
+    "http": {
+      "methodNotAllowed": "Method not allowed.",
+      "invalidJson": "Invalid request (malformed JSON)."
+    },
+    "auth": {
+      "missingToken": "Session missing. Please sign in again.",
+      "invalidToken": "Session expired. Please sign in again.",
+      "profileNotFound": "Profile not found.",
+      "accountDeactivated": "Your account has been deactivated.",
+      "requiresGlobalAdmin": "Restricted to global admins.",
+      "captchaInvalid": "Invalid anti-bot challenge.",
+      "captchaWrong": "Incorrect challenge answer.",
+      "checkFailed": "Could not validate your account.",
+      "currentPasswordWrong": "Current password is incorrect.",
+      "invalidEmail": "Invalid email.",
+      "invalidEmailDomain": "Email domain not allowed.",
+      "passwordRequired": "Enter your password.",
+      "passwordRequirements": "Password does not meet the minimum requirements.",
+      "passwordTooLong": "Password is too long.",
+      "invalidCredentials": "Invalid email or password.",
+      "emailNotConfirmed": "Please confirm your email before signing in.",
+      "userAlreadyRegistered": "An account with this email already exists.",
+      "userNotFound": "User not found.",
+      "passwordTooShort": "Password is too short.",
+      "rateLimited": "Too many attempts. Please wait a moment and try again.",
+      "signupDisabled": "New account sign-ups are disabled.",
+      "networkError": "Connection failed. Check your internet and try again."
+    },
+    "items": {
+      "titleRequired": "Title is required (max 200 characters).",
+      "invalidTitle": "Invalid title.",
+      "descriptionTooLong": "Description is too long (max 2000 characters).",
+      "invalidStatus": "Invalid status.",
+      "invalidId": "Invalid item id.",
+      "notFound": "Item not found.",
+      "nothingToUpdate": "Nothing to update.",
+      "createFailed": "Could not create the item.",
+      "updateFailed": "Could not update the item.",
+      "deleteFailed": "Could not delete the item.",
+      "loadFailed": "Could not load items.",
+      "forbidden": "You do not have permission to change this item."
+    },
+    "profile": {
+      "nameRequired": "Enter your name.",
+      "nameTooLong": "Name is too long (max 120 characters).",
+      "avatarInvalid": "Invalid image. Use JPG, PNG or WebP.",
+      "avatarUrlInvalid": "Invalid image URL.",
+      "avatarUrlTooLong": "Image URL is too long.",
+      "invalidNewEmail": "Invalid new email.",
+      "sameEmail": "The new email is the same as the current one.",
+      "confirmEmailMismatch": "Email confirmation does not match.",
+      "emailUnavailable": "This email is already in use.",
+      "updateNameFailed": "Could not update your name.",
+      "updateAvatarFailed": "Could not update your photo.",
+      "updatePasswordFailed": "Could not update your password.",
+      "updateEmailFailed": "Could not update your email.",
+      "emailAlreadyUsed": "This email is already used by another account.",
+      "lastAdminCannotDelete": "You are the last active administrator and cannot delete your own account. Promote another admin first.",
+      "deleteAccountFailed": "Could not delete your account.",
+      "newPasswordSameAsCurrent": "The new password must be different from the current one."
+    },
+    "users": {
+      "userIdRequired": "User id is required.",
+      "invalidUserId": "Invalid user id.",
+      "invalidAction": "Invalid action.",
+      "notFound": "User not found.",
+      "loadFailed": "Could not load users.",
+      "loadRolesFailed": "Could not load roles.",
+      "loadTargetFailed": "Could not load the user.",
+      "verifyFailed": "Could not verify the user.",
+      "adminCountFailed": "Could not count administrators.",
+      "cannotDemoteSelf": "You cannot remove your own admin role.",
+      "alreadyActive": "User is already active.",
+      "alreadyDeactivated": "User is already deactivated.",
+      "confirmRequired": "Confirmation required.",
+      "promoteFailed": "Could not promote the user.",
+      "demoteFailed": "Could not demote the admin.",
+      "deactivateFailed": "Could not deactivate the user.",
+      "reactivateFailed": "Could not reactivate the user.",
+      "cannotActOnSelf": "You cannot perform this action on your own account.",
+      "cannotRemoveLastActiveAdmin": "Cannot remove the last active global administrator.",
+      "deleteFailed": "Could not delete the user."
+    },
+    "admin": {
+      "statsFailed": "Could not load global stats."
+    },
+    "dashboard": {
+      "statsFailed": "Could not load stats."
+    },
+    "terms": {
+      "acceptFailed": "Could not record terms acceptance."
+    },
+    "invalidAction": "Invalid action.",
+    "unexpected": "Unexpected error. Please try again."
+  }
+}

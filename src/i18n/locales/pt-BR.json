@@ -1,0 +1,746 @@
+{
+  "common": {
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "remove": "Remover",
+    "close": "Fechar",
+    "back": "Voltar",
+    "loading": "Carregando…",
+    "saving": "Salvando…",
+    "creating": "Criando…",
+    "deleting": "Removendo…",
+    "sending": "Enviando…",
+    "error": "Algo deu errado",
+    "success": "Operação concluída com sucesso.",
+    "required": "Obrigatório",
+    "optional": "Opcional",
+    "search": "Buscar",
+    "actions": "Ações",
+    "status": "Status",
+    "createdAt": "Criado em",
+    "updatedAt": "Atualizado em",
+    "of": "de",
+    "showing": "Mostrando",
+    "perPage": "Por página:",
+    "previous": "Anterior",
+    "next": "Próxima",
+    "page": "Página",
+    "more": "Mais",
+    "yes": "Sim",
+    "no": "Não",
+    "edit": "Editar",
+    "view": "Ver",
+    "discard": "Descartar",
+    "create": "Criar",
+    "update": "Atualizar"
+  },
+  "language": {
+    "label": "Idioma",
+    "pt-BR": "Português",
+    "en": "Inglês",
+    "es": "Espanhol",
+    "switcherAria": "Selecionar idioma"
+  },
+  "theme": {
+    "toggleAria": "Alternar tema",
+    "appearance": "Aparência",
+    "light": "Claro",
+    "dark": "Escuro",
+    "system": "Sistema"
+  },
+  "nav": {
+    "navigation": "Navegação",
+    "administration": "Administração",
+    "dashboard": "Dashboard",
+    "items": "Items",
+    "search": "Buscar profissionais",
+    "myProfessionalProfile": "Meu perfil profissional",
+    "customerSignup": "Cadastro de cliente",
+    "marketplace": "Marketplace",
+    "branding": "Personalização",
+    "profile": "Meu perfil",
+    "users": "Usuários",
+    "settings": "Configurações",
+    "panel": "Painel",
+    "logout": "Sair",
+    "openProfile": "Abrir perfil de {{name}}",
+    "logoutAria": "Sair da conta",
+    "toggleSidebar": "Alternar menu lateral"
+  },
+  "breadcrumbs": {
+    "home": "Início",
+    "homeAria": "Ir para o dashboard"
+  },
+  "auth": {
+    "heroHeadline": "O profissional ideal para sua casa, a um clique de distância.",
+    "heroSubheadline": "Pedreiros, eletricistas, encanadores, pintores e RCS Prime ProService verificados — fale direto pelo WhatsApp, sem taxas escondidas.",
+    "feature": {
+      "security": "Profissionais verificados e bem avaliados",
+      "modern": "Contato direto pelo WhatsApp, sem intermediários",
+      "multitenant": "Avaliações reais e orçamentos sem compromisso"
+    },
+    "signIn": "Entrar",
+    "signingIn": "Entrando…",
+    "signUp": "Criar conta",
+    "creating": "Criando conta…",
+    "createWorkspace": "Criar conta grátis",
+    "accessYourWorkspace": "Entre para contratar ou oferecer serviços",
+    "freeSignup": "É grátis e leva menos de 1 minuto",
+    "email": "Email",
+    "password": "Senha",
+    "fullName": "Nome completo",
+    "fullNamePlaceholder": "Maria Silva",
+    "emailPlaceholder": "voce@email.com",
+    "forgotPassword": "Esqueci minha senha",
+    "noAccount": "Ainda não tem conta?",
+    "hasAccount": "Já tem conta?",
+    "welcomeBack": "Bem-vindo de volta!",
+    "workspaceCreated": "Conta criada! Bem-vindo ao RCS Prime ProService.",
+    "termsAccept": "Li e concordo com os <terms>Termos de Serviço</terms> e a <privacy>Política de Privacidade</privacy>.",
+    "blockedPasswords": "Senhas comuns ou vazadas são bloqueadas automaticamente.",
+    "recoverPassword": "Recuperar senha",
+    "recoverDescription": "Informe o email da sua conta. Enviaremos um link seguro para você criar uma nova senha.",
+    "recoverSent": "Se houver uma conta com esse email, enviaremos um link para redefinir sua senha. Verifique também a caixa de spam.",
+    "sendLink": "Enviar link",
+    "emailSentTo": "Email enviado para <strong>{{email}}</strong>",
+    "checkEmailReset": "Verifique seu email para redefinir a senha",
+    "resetTitle": "Redefinir senha",
+    "resetSubtitle": "Crie uma nova senha para acessar sua conta",
+    "resetValidating": "Validando seu link…",
+    "resetInvalid": "Link inválido ou expirado",
+    "resetInvalidDesc": "O link de redefinição de senha não é válido ou já expirou. Solicite um novo link na tela de login.",
+    "resetBackToLogin": "Voltar ao login",
+    "newPassword": "Nova senha",
+    "newPasswordPlaceholder": "Crie uma senha forte",
+    "confirmNewPassword": "Confirme a nova senha",
+    "resetSubmit": "Redefinir senha",
+    "resetCancel": "Cancelar e voltar ao login",
+    "resetDone": "Senha atualizada!",
+    "resetRedirecting": "Redirecionando para o login…",
+    "resetSuccess": "Senha redefinida com sucesso",
+    "registrationDisabledTitle": "Cadastro indisponível",
+    "registrationDisabledDesc": "O cadastro de novas contas está temporariamente desabilitado pelo administrador. Se você já tem uma conta, faça login.",
+    "goToLogin": "Ir para o login",
+    "errors": {
+      "needEmail": "Informe seu email",
+      "invalidEmail": "Digite um email válido",
+      "needName": "Informe seu nome completo",
+      "passwordRequirements": "Sua senha não atende a todos os requisitos",
+      "passwordMismatch": "As senhas não coincidem",
+      "captcha": "Resolva o desafio anti-robô",
+      "needAcceptTerms": "Você precisa aceitar os Termos e a Política de Privacidade",
+      "emailValidation": "Não foi possível validar o email. Tente novamente.",
+      "domainNotAllowed": "Domínio de email não permitido.",
+      "validationFailed": "Validação falhou",
+      "termsNotRecorded": "Conta criada, mas não foi possível registrar o aceite dos termos. Tente novamente nas configurações.",
+      "passwordMinRules": "Sua senha não atende aos requisitos mínimos",
+      "deactivatedTitle": "Sua conta foi desativada",
+      "deactivatedDesc": "Você será redirecionado."
+    }
+  },
+  "password": {
+    "show": "Mostrar senha",
+    "hide": "Ocultar senha",
+    "strengthWeak": "Fraca",
+    "strengthMedium": "Média",
+    "strengthStrong": "Forte",
+    "rules": {
+      "length": "Mínimo 8 caracteres",
+      "uppercase": "1 letra maiúscula (A-Z)",
+      "lowercase": "1 letra minúscula (a-z)",
+      "number": "1 número (0-9)",
+      "special": "1 caractere especial (!@#$…)"
+    },
+    "confirmLabel": "Confirme sua senha",
+    "confirmPlaceholder": "Digite a senha novamente",
+    "match": "Senhas coincidem",
+    "mismatch": "Não coincidem"
+  },
+  "humanCheck": {
+    "label": "Não sou robô",
+    "hint": "Resolva a soma para confirmar que você não é um robô.",
+    "challengeAria": "Quanto é {{a}} mais {{b}}?",
+    "refresh": "Gerar novo desafio",
+    "success": "Confirmado — você não é um robô."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Visão geral do seu RCS Prime ProService.",
+    "totalItems": "Total de items",
+    "active": "Ativos",
+    "archived": "Arquivados",
+    "last7Days": "Últimos 7 dias",
+    "globalMetrics": "Métricas globais",
+    "globalMetricsDesc": "Visão consolidada de toda a plataforma — visível apenas para admins globais.",
+    "globalAdmin": "Admin global",
+    "workspaces": "RCS Prime ProService",
+    "activeUsers": "Usuários ativos",
+    "deactivatedUsers": "Desativados",
+    "globalAdmins": "Admins globais",
+    "welcome": "Bem-vindo 👋",
+    "welcomeBody": "Este é o seu RCS Prime ProService isolado. Todas as operações passam por Edge Functions com verificação de JWT e isolamento por tenant. Acesse <strong>Items</strong> na sidebar para começar a criar registros."
+  },
+  "items": {
+    "title": "Items",
+    "subtitle": "Gerencie os registros do seu RCS Prime ProService.",
+    "new": "Novo item",
+    "edit": "Editar item",
+    "searchPlaceholder": "Buscar por título…",
+    "empty": "Nenhum item ainda. Clique em <strong>Novo item</strong> para começar.",
+    "emptyMobile": "Nenhum item ainda. Toque em <strong>Novo item</strong> para começar.",
+    "columns": {
+      "title": "Título",
+      "status": "Status",
+      "createdAt": "Criado em",
+      "actions": "Ações"
+    },
+    "status": {
+      "active": "Ativo",
+      "draft": "Rascunho",
+      "archived": "Arquivado"
+    },
+    "dialog": {
+      "newTitle": "Novo item",
+      "editTitle": "Editar item",
+      "newDesc": "Preencha os dados do novo item.",
+      "editDesc": "Atualize as informações abaixo.",
+      "fieldTitle": "Título",
+      "fieldDescription": "Descrição",
+      "descPlaceholder": "Opcional",
+      "fieldStatus": "Status",
+      "create": "Criar",
+      "save": "Salvar",
+      "saving": "Salvando…"
+    },
+    "delete": {
+      "title": "Remover item?",
+      "description": "Esta ação não pode ser desfeita. O item <strong>{{title}}</strong> será removido permanentemente.",
+      "confirm": "Remover",
+      "removing": "Removendo…"
+    },
+    "toasts": {
+      "titleRequired": "O título é obrigatório.",
+      "created": "Item criado.",
+      "updated": "Item atualizado.",
+      "removed": "Item removido."
+    },
+    "editAria": "Editar {{title}}",
+    "deleteAria": "Excluir {{title}}",
+    "pagination": {
+      "singular": "item",
+      "plural": "items"
+    }
+  },
+  "profile": {
+    "title": "Meu perfil",
+    "subtitle": "Atualize suas informações pessoais e credenciais de acesso.",
+    "personalInfo": "Informações pessoais",
+    "currentEmail": "Email atual",
+    "newEmail": "Novo email",
+    "newEmailPlaceholder": "novo@empresa.com",
+    "currentPassword": "Senha atual",
+    "passwordSection": "Alterar senha",
+    "emailSection": "Email",
+    "saveName": "Salvar nome",
+    "saveEmail": "Salvar email",
+    "savePassword": "Salvar senha",
+    "noName": "Sem nome",
+    "createdOn": "Conta criada em {{date}}",
+    "changePhoto": "Trocar foto",
+    "addPhoto": "Adicionar foto",
+    "photoHint": "JPG, PNG ou WebP — máx. 2 MB.",
+    "dangerZone": "Zona de risco",
+    "deleteAccount": "Excluir minha conta",
+    "deleteAccountTitle": "Excluir conta permanentemente",
+    "deleteAccountDesc": "Esta ação remove sua conta e todos os dados do seu RCS Prime ProService. Não pode ser desfeita.",
+    "deleteConfirmEmail": "Digite seu email para confirmar",
+    "deleteConfirmButton": "Excluir definitivamente",
+    "toasts": {
+      "loadFailed": "Não foi possível carregar seu perfil.",
+      "needName": "Informe seu nome completo",
+      "nameTooLong": "Nome muito longo (máx. 120 caracteres)",
+      "nameUpdated": "Nome atualizado.",
+      "invalidFormat": "Formato inválido. Use JPG, PNG ou WebP.",
+      "imageTooLarge": "A imagem é muito grande. Tamanho máximo: 2 MB.",
+      "uploadFailed": "Falha ao enviar a imagem.",
+      "photoUpdated": "Foto de perfil atualizada.",
+      "photoRemoved": "Foto removida.",
+      "invalidEmail": "Digite um email válido",
+      "needCurrentPwdEmail": "Informe sua senha atual para confirmar",
+      "emailUpdated": "Email atualizado. Verifique sua caixa de entrada se um link de confirmação for solicitado.",
+      "needCurrentPwd": "Informe sua senha atual",
+      "newPwdRules": "A nova senha não atende a todos os requisitos",
+      "confirmMismatch": "A confirmação não coincide com a nova senha",
+      "samePassword": "A nova senha deve ser diferente da atual",
+      "passwordUpdated": "Senha atualizada com sucesso.",
+      "noEmail": "Email atual indisponível",
+      "emailMismatch": "O email digitado não confere com sua conta",
+      "accountDeleted": "Conta excluída. Até breve."
+    }
+  },
+  "admin": {
+    "users": {
+      "title": "Usuários",
+      "subtitle": "Visão de plataforma — todos os usuários e RCS Prime ProService. Promova admins, desative ou exclua contas.",
+      "searchPlaceholder": "Buscar por nome ou e-mail…",
+      "total": "Total: <strong>{{count}}</strong> usuário(s)",
+      "you": "(você)",
+      "noUsers": "Nenhum usuário cadastrado.",
+      "columns": {
+        "user": "Usuário",
+        "workspace": "RCS Prime ProService",
+        "registeredAt": "Cadastrado em",
+        "status": "Status",
+        "role": "Papel",
+        "actions": "Ações"
+      },
+      "status": {
+        "active": "Ativo",
+        "deactivated": "Desativado"
+      },
+      "role": {
+        "admin": "Admin",
+        "owner": "Owner"
+      },
+      "actions": {
+        "reactivate": "Reativar conta",
+        "deactivate": "Desativar conta",
+        "deletePerm": "Excluir permanentemente",
+        "promote": "Promover",
+        "demote": "Remover admin",
+        "moreAria": "Mais ações",
+        "account": "Conta"
+      },
+      "restricted": "Acesso restrito a admins globais.",
+      "toasts": {
+        "promoted": "Usuário promovido a admin.",
+        "demoted": "Admin removido.",
+        "deactivated": "Usuário desativado.",
+        "reactivated": "Usuário reativado.",
+        "deleted": "Usuário excluído permanentemente.",
+        "confirmMismatch": "Confirmação não confere."
+      },
+      "dialogs": {
+        "promoteTitle": "Promover a admin global?",
+        "promoteDesc": "{{name}} terá acesso a todos os RCS Prime ProService da plataforma.",
+        "demoteTitle": "Remover admin global?",
+        "demoteDesc": "{{name}} perderá o acesso global, mas permanecerá como owner do próprio RCS Prime ProService.",
+        "deactivateTitle": "Desativar conta?",
+        "deactivateDesc": "{{name}} não conseguirá mais entrar. Os dados ficam preservados.",
+        "reactivateTitle": "Reativar conta?",
+        "reactivateDesc": "{{name}} poderá entrar novamente.",
+        "deleteTitle": "Excluir definitivamente?",
+        "deleteDesc": "Digite <strong>{{email}}</strong> para confirmar. Esta ação não pode ser desfeita.",
+        "reasonLabel": "Motivo (opcional, registrado no histórico)",
+        "reasonPlaceholder": "Ex.: violação de termos, abuso, encerramento de inscrições…",
+        "typeToConfirm": "Digite o e-mail para confirmar",
+        "confirm": "Confirmar"
+      },
+      "pagination": {
+        "singular": "usuário",
+        "plural": "usuários"
+      }
+    },
+    "settings": {
+      "title": "Configurações",
+      "subtitle": "Configurações globais da plataforma. Mudanças afetam todos os RCS Prime ProService.",
+      "allowRegistration": "Permitir cadastro de novos usuários",
+      "allowRegistrationDesc": "Quando desabilitado, a página de cadastro fica indisponível e novas tentativas de signup são bloqueadas pelo servidor. Logins existentes continuam funcionando normalmente.",
+      "lastUpdated": "Última alteração: {{date}}",
+      "disabledWarning": "O cadastro está <strong>desabilitado</strong>. Visitantes em /signup verão uma mensagem informando que a criação de contas está temporariamente fechada.",
+      "reasonLabel": "Motivo da próxima alteração (opcional, registrado no histórico)",
+      "reasonPlaceholder": "Ex.: Manutenção programada, prevenção de abuso, encerramento de inscrições…",
+      "history": "Histórico de alterações",
+      "totalSuffix": "({{count}} no total)",
+      "columns": {
+        "when": "Quando",
+        "field": "Campo",
+        "fromTo": "De → Para",
+        "reason": "Motivo",
+        "by": "Por"
+      },
+      "noChanges": "Nenhuma alteração registrada ainda.",
+      "backToUsers": "← Voltar para Usuários",
+      "toasts": {
+        "loadSettings": "Não foi possível carregar as configurações.",
+        "loadHistory": "Não foi possível carregar o histórico.",
+        "forbidden": "Apenas administradores globais podem alterar esta configuração.",
+        "updateFailed": "Falha ao atualizar a configuração.",
+        "enabled": "Cadastro de novos usuários habilitado.",
+        "disabled": "Cadastro de novos usuários desabilitado."
+      },
+      "pagination": {
+        "singular": "alteração",
+        "plural": "alterações"
+      }
+    }
+  },
+  "branding": {
+    "title": "Personalização",
+    "badge": "White-label",
+    "subtitle": "Defina a identidade do seu RCS Prime ProService. As mudanças aplicam-se imediatamente para todos os membros deste RCS Prime ProService.",
+    "companyName": "Nome da empresa",
+    "companyPlaceholder": "Ex.: Acme Tecnologia",
+    "primaryColor": "Cor principal",
+    "pickColorAria": "Selecionar cor",
+    "applyColorAria": "Aplicar cor {{color}}",
+    "resetColor": "Restaurar cor padrão",
+    "colorHint": "A pré-visualização ao lado e a barra lateral atualizam ao vivo conforme você escolhe a cor.",
+    "logoLabel": "Logo da empresa",
+    "logoOptional": "(opcional)",
+    "uploadLogo": "Enviar logo",
+    "changeLogo": "Trocar logo",
+    "logoHint": "PNG, JPG, WebP ou SVG, até 1MB.",
+    "discard": "Descartar",
+    "saveChanges": "Salvar alterações",
+    "preview": "Pré-visualização ao vivo",
+    "primaryButton": "Botão primário",
+    "secondaryButton": "Secundário",
+    "badgeLabel": "Badge",
+    "softBadge": "Soft",
+    "exampleLink": "Link de exemplo",
+    "activeHighlight": "Estado ativo / destaque na cor da marca.",
+    "permissionDenied": "Apenas o <strong>owner</strong> do RCS Prime ProService ou um <strong>admin global</strong> podem editar a personalização.",
+    "backToDashboard": "Voltar para o dashboard",
+    "toasts": {
+      "permissionFailed": "Não foi possível verificar suas permissões.",
+      "invalidFormat": "Formato inválido. Use PNG, JPG, WebP ou SVG.",
+      "imageTooLarge": "Imagem muito grande. Máximo: 1MB.",
+      "noWorkspace": "RCS Prime ProService não identificado.",
+      "uploadFailed": "Falha ao enviar logo.",
+      "logoUploaded": "Logo enviada. Clique em Salvar para aplicar.",
+      "nameRange": "Nome da empresa precisa ter entre 1 e 80 caracteres.",
+      "invalidColor": "Cor inválida. Use o formato #RRGGBB.",
+      "saveFailed": "Falha ao salvar personalização.",
+      "saved": "Personalização salva."
+    }
+  },
+  "deactivated": {
+    "metaTitle": "Conta desativada",
+    "metaDesc": "Sua conta foi desativada por um administrador. Entre em contato para reativar o acesso.",
+    "title": "Sua conta foi desativada",
+    "body": "O acesso à sua conta foi suspenso por um administrador da plataforma. Suas sessões ativas foram encerradas e os dados do seu RCS Prime ProService permanecem preservados.",
+    "loadingDetails": "Carregando detalhes…",
+    "reasonLabel": "Motivo informado",
+    "nextSteps": "Próximos passos",
+    "step1": "Entre em contato com um administrador da plataforma.",
+    "step2": "Solicite a reativação descrevendo o motivo.",
+    "step3": "Após a reativação, você poderá entrar normalmente.",
+    "backToLogin": "Voltar ao login"
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "body": "A página que você procura não existe ou foi movida.",
+    "backHome": "Voltar ao início"
+  },
+  "errorBoundary": {
+    "title": "Algo deu errado",
+    "body": "Ocorreu um erro inesperado. Tente novamente.",
+    "tryAgain": "Tentar novamente",
+    "goHome": "Ir para o início"
+  },
+  "cookies": {
+    "bannerAria": "Aviso de cookies",
+    "title": "Sua privacidade é importante",
+    "description": "Usamos cookies essenciais para o funcionamento do site e, com seu consentimento, cookies opcionais para analisar o uso e personalizar sua experiência. Você pode revogar a qualquer momento. Saiba mais na <link>Política de Privacidade</link>.",
+    "configure": "Configurar",
+    "rejectOptional": "Rejeitar opcionais",
+    "acceptAll": "Aceitar todos",
+    "preferences": "Preferências de cookies",
+    "preferencesDesc": "Escolha quais categorias de cookies deseja permitir. Você pode mudar essa decisão a qualquer momento. Cookies essenciais são necessários para o funcionamento do sistema e não podem ser desativados.",
+    "essential": "Essenciais",
+    "essentialDesc": "Necessários para login, segurança e navegação básica. Sempre ativos.",
+    "analytics": "Analíticos",
+    "analyticsDesc": "Ajudam a entender como o site é usado para melhorá-lo (ex.: páginas mais visitadas).",
+    "marketing": "Marketing",
+    "marketingDesc": "Usados para mostrar anúncios mais relevantes em outros sites (remarketing, pixels).",
+    "functional": "Funcionais",
+    "functionalDesc": "Lembram suas preferências (tema, idioma, layout) para uma experiência mais conveniente.",
+    "essentialsOnly": "Apenas essenciais",
+    "savePrefs": "Salvar preferências",
+    "configureCookies": "Configurar cookies"
+  },
+  "privacy": {
+    "metaTitle": "Política de Privacidade — RCS Prime ProService",
+    "metaDesc": "Política de Privacidade da plataforma RCS Prime ProService: como coletamos, usamos, armazenamos e protegemos seus dados pessoais.",
+    "title": "Política de Privacidade",
+    "lastUpdated": "Última atualização: {{date}}",
+    "seeAlso": "Veja também os <link>Termos de Serviço</link>.",
+    "sections": {
+      "who": {
+        "title": "1. Quem somos",
+        "body": "A plataforma RCS Prime ProService é um serviço SaaS multi-tenant. Esta Política descreve como tratamos seus dados pessoais em conformidade com a LGPD (Lei nº 13.709/2018) e práticas internacionais como o GDPR."
+      },
+      "data": {
+        "title": "2. Dados que coletamos",
+        "intro": "Coletamos apenas o necessário para operar o Serviço:",
+        "registrationLabel": "Cadastro",
+        "registration": "nome completo, e-mail e senha (armazenada de forma criptografada).",
+        "workspaceLabel": "Conteúdo do RCS Prime ProService",
+        "workspace": "itens, descrições e metadados que você cria dentro da plataforma.",
+        "usageLabel": "Dados de uso",
+        "usage": "logs de acesso, endereço IP, tipo de navegador e timestamps, usados para segurança e diagnóstico.",
+        "cookiesLabel": "Cookies essenciais",
+        "cookies": "tokens de sessão para manter você autenticado.",
+        "noSensitive": "Não coletamos dados sensíveis nem dados de menores de idade."
+      },
+      "usage": {
+        "title": "3. Como usamos seus dados",
+        "item1": "Operar, manter e melhorar a plataforma;",
+        "item2": "Autenticar você e isolar seu RCS Prime ProService dos demais;",
+        "item3": "Detectar fraude, abuso e violações dos Termos;",
+        "item4": "Comunicar atualizações importantes do Serviço;",
+        "item5": "Cumprir obrigações legais, regulatórias e judiciais aplicáveis."
+      },
+      "legal": {
+        "title": "4. Base legal (LGPD)",
+        "intro": "O tratamento dos seus dados se baseia em:",
+        "contractLabel": "Execução de contrato",
+        "contract": "para fornecer o Serviço que você contratou;",
+        "interestLabel": "Legítimo interesse",
+        "interest": "segurança da plataforma e prevenção a fraudes;",
+        "obligationLabel": "Cumprimento de obrigação legal",
+        "obligation": "quando exigido por lei;",
+        "consentLabel": "Consentimento",
+        "consent": "quando aplicável e expressamente solicitado."
+      },
+      "sharing": {
+        "title": "5. Compartilhamento com terceiros",
+        "body": "Não vendemos seus dados. Compartilhamos apenas com provedores de infraestrutura indispensáveis (hospedagem, banco de dados, autenticação, e-mail transacional), que atuam como operadores e estão sujeitos a obrigações de confidencialidade. Eventualmente podemos divulgar dados em resposta a ordens judiciais legítimas."
+      },
+      "security": {
+        "title": "6. Segurança",
+        "item1": "Senhas armazenadas com hash forte (bcrypt/argon);",
+        "item2": "Comunicação criptografada via HTTPS/TLS em todo o tráfego;",
+        "item3": "Isolamento de dados por tenant via Row-Level Security e validações server-side em funções de backend;",
+        "item4": "Bloqueio de senhas vazadas (HIBP) e provedores de e-mail descartáveis;",
+        "item5": "Logs de acesso, monitoramento e revogação imediata de sessões comprometidas.",
+        "body": "Apesar dos controles, nenhum sistema é 100% imune. Em caso de incidente, comunicaremos os titulares afetados conforme a LGPD."
+      },
+      "retention": {
+        "title": "7. Retenção de dados",
+        "body": "Mantemos seus dados enquanto sua conta estiver ativa. Após o encerramento, dados podem ser removidos em até 90 dias, exceto quando a retenção for exigida por lei (ex.: registros fiscais ou de segurança)."
+      },
+      "rights": {
+        "title": "8. Seus direitos (LGPD)",
+        "intro": "Você pode, a qualquer momento, solicitar:",
+        "item1": "Confirmação da existência de tratamento;",
+        "item2": "Acesso, correção ou portabilidade dos seus dados;",
+        "item3": "Anonimização, bloqueio ou eliminação de dados desnecessários;",
+        "item4": "Revogação do consentimento, quando aplicável;",
+        "item5": "Informação sobre com quem compartilhamos seus dados.",
+        "body": "Solicitações podem ser enviadas pelo canal de suporte da plataforma."
+      },
+      "cookies": {
+        "title": "9. Cookies",
+        "body": "Utilizamos apenas cookies estritamente necessários (sessão, autenticação, preferências). Não utilizamos cookies de publicidade ou rastreamento de terceiros sem consentimento explícito."
+      },
+      "transfer": {
+        "title": "10. Transferência internacional",
+        "body": "Alguns provedores de infraestrutura podem armazenar dados fora do Brasil. Garantimos que tais transferências ocorrem em jurisdições com nível adequado de proteção e/ou sob cláusulas contratuais compatíveis com a LGPD."
+      },
+      "changes": {
+        "title": "11. Alterações desta Política",
+        "body": "Podemos atualizar esta Política. Mudanças significativas serão comunicadas pela plataforma ou por e-mail. A versão vigente sempre estará disponível nesta página com a data de última atualização."
+      },
+      "contact": {
+        "title": "12. Contato",
+        "body": "Em caso de dúvidas sobre privacidade ou para exercer seus direitos, entre em contato pelo canal de suporte disponibilizado dentro do Serviço."
+      }
+    }
+  },
+  "terms": {
+    "metaTitle": "Termos de Serviço — RCS Prime ProService",
+    "metaDesc": "Termos de Serviço da plataforma RCS Prime ProService: regras de uso, contas, conteúdo, propriedade intelectual, limitações e rescisão.",
+    "title": "Termos de Serviço",
+    "lastUpdated": "Última atualização: {{date}}",
+    "seeAlso": "Veja também a <link>Política de Privacidade</link>.",
+    "sections": {
+      "acceptance": {
+        "title": "1. Aceitação dos Termos",
+        "body": "Ao criar uma conta ou utilizar a plataforma RCS Prime ProService (\"Serviço\"), você declara ter lido, compreendido e concordado integralmente com estes Termos de Serviço (\"Termos\") e com a <privacyLink>Política de Privacidade</privacyLink>. Caso não concorde, não utilize o Serviço."
+      },
+      "service": {
+        "title": "2. Descrição do Serviço",
+        "body": "O RCS Prime ProService é uma plataforma SaaS multi-tenant que permite que usuários organizem dados em painéis isolados, gerenciem itens e colaborem dentro de seu próprio ambiente. O Serviço é fornecido \"como está\", podendo evoluir, ser atualizado ou ter funcionalidades alteradas a qualquer momento."
+      },
+      "account": {
+        "title": "3. Cadastro e Conta",
+        "item1": "Você deve fornecer informações verdadeiras, atuais e completas durante o cadastro.",
+        "item2": "Você é o único responsável por manter a confidencialidade da sua senha e por toda atividade realizada na sua conta.",
+        "item3": "É necessário ter pelo menos 18 anos ou possuir capacidade legal para celebrar contratos vinculantes.",
+        "item4": "Notifique-nos imediatamente em caso de uso não autorizado da sua conta."
+      },
+      "acceptableUse": {
+        "title": "4. Uso Aceitável",
+        "intro": "Você concorda em NÃO utilizar o Serviço para:",
+        "item1": "Violar leis, regulamentos ou direitos de terceiros;",
+        "item2": "Enviar spam, conteúdo ilegal, difamatório, ofensivo, malware ou código malicioso;",
+        "item3": "Tentar burlar mecanismos de segurança, autenticação ou isolamento entre tenants;",
+        "item4": "Realizar engenharia reversa, scraping massivo ou sobrecarregar a infraestrutura;",
+        "item5": "Criar contas falsas, automatizadas ou com identidade fraudulenta."
+      },
+      "content": {
+        "title": "5. Conteúdo do Usuário",
+        "body1": "Você mantém todos os direitos sobre os dados que insere no Serviço (\"Conteúdo\"). Ao utilizar a plataforma, você nos concede uma licença limitada, não exclusiva e revogável para armazenar, processar e exibir esse Conteúdo exclusivamente para operar e fornecer o Serviço a você.",
+        "body2": "Você é o único responsável pela legalidade, precisão e adequação do Conteúdo que envia."
+      },
+      "intellectual": {
+        "title": "6. Propriedade Intelectual",
+        "body": "Todos os direitos sobre o software, marca, design, código-fonte e materiais do RCS Prime ProService pertencem aos seus respectivos titulares. Os Termos não concedem qualquer licença para uso da nossa marca ou propriedade intelectual além do necessário para utilizar o Serviço."
+      },
+      "payments": {
+        "title": "7. Pagamentos e Planos",
+        "body": "O RCS Prime ProService pode oferecer planos gratuitos e pagos. Eventuais valores, renovações automáticas, política de reembolso e impostos serão informados na contratação. Atrasos podem suspender o acesso até a regularização."
+      },
+      "suspension": {
+        "title": "8. Suspensão e Encerramento",
+        "body": "Podemos suspender, desativar ou excluir contas que violem estes Termos, com ou sem aviso prévio, especialmente em casos de fraude, abuso ou risco à plataforma. Você pode encerrar sua conta a qualquer momento. Após o encerramento, dados podem ser removidos conforme a Política de Privacidade."
+      },
+      "liability": {
+        "title": "9. Limitação de Responsabilidade",
+        "body": "Na máxima extensão permitida por lei, o RCS Prime ProService não se responsabiliza por danos indiretos, lucros cessantes, perda de dados ou interrupções do Serviço. A responsabilidade total agregada está limitada ao valor efetivamente pago por você nos 12 meses anteriores ao evento."
+      },
+      "changes": {
+        "title": "10. Modificações",
+        "body": "Podemos atualizar estes Termos periodicamente. Alterações relevantes serão comunicadas pela plataforma ou por e-mail. O uso continuado após as alterações representa aceitação da nova versão."
+      },
+      "law": {
+        "title": "11. Lei Aplicável e Foro",
+        "body": "Estes Termos são regidos pelas leis da República Federativa do Brasil. Fica eleito o foro da comarca do titular do Serviço para dirimir quaisquer controvérsias, com renúncia a qualquer outro, por mais privilegiado que seja."
+      },
+      "contact": {
+        "title": "12. Contato",
+        "body": "Dúvidas sobre estes Termos podem ser enviadas para o canal de suporte disponibilizado dentro do Serviço."
+      }
+    }
+  },
+  "pagination": {
+    "showingRange": "Mostrando <strong>{{from}}</strong>–<strong>{{to}}</strong> de <strong>{{total}}</strong> {{unit}}",
+    "noneFound": "Nenhum {{unit}} encontrado",
+    "perPage": "Por página:",
+    "previous": "Anterior",
+    "next": "Próxima",
+    "ariaNav": "Paginação",
+    "ariaPrev": "Página anterior",
+    "ariaNext": "Próxima página",
+    "ariaGoTo": "Ir para página {{page}}",
+    "ariaPerPage": "Itens por página"
+  },
+  "errors": {
+    "unknown": "Algo deu errado. Tente novamente.",
+    "legacy": "{{raw}}",
+    "emptyResponse": "Resposta vazia do servidor.",
+    "server": {
+      "misconfiguration": "Servidor mal configurado. Tente novamente mais tarde."
+    },
+    "http": {
+      "methodNotAllowed": "Método não permitido.",
+      "invalidJson": "Requisição inválida (JSON malformado)."
+    },
+    "auth": {
+      "missingToken": "Sessão ausente. Faça login novamente.",
+      "invalidToken": "Sessão expirada. Faça login novamente.",
+      "profileNotFound": "Perfil não encontrado.",
+      "accountDeactivated": "Sua conta foi desativada.",
+      "requiresGlobalAdmin": "Acesso restrito a administradores globais.",
+      "captchaInvalid": "Desafio anti-robô inválido.",
+      "captchaWrong": "Resposta do desafio incorreta.",
+      "checkFailed": "Não foi possível validar sua conta.",
+      "currentPasswordWrong": "Senha atual incorreta.",
+      "invalidEmail": "Email inválido.",
+      "invalidEmailDomain": "Domínio de email não permitido.",
+      "passwordRequired": "Informe sua senha.",
+      "passwordRequirements": "A senha não atende aos requisitos mínimos.",
+      "passwordTooLong": "Senha muito longa.",
+      "invalidCredentials": "Email ou senha incorretos.",
+      "emailNotConfirmed": "Confirme seu email antes de entrar.",
+      "userAlreadyRegistered": "Já existe uma conta com este email.",
+      "userNotFound": "Usuário não encontrado.",
+      "passwordTooShort": "A senha é muito curta.",
+      "rateLimited": "Muitas tentativas. Aguarde alguns instantes e tente novamente.",
+      "signupDisabled": "O cadastro de novas contas está desabilitado.",
+      "networkError": "Falha de conexão. Verifique sua internet e tente novamente."
+    },
+    "items": {
+      "titleRequired": "O título é obrigatório (máx. 200 caracteres).",
+      "invalidTitle": "Título inválido.",
+      "descriptionTooLong": "Descrição muito longa (máx. 2000 caracteres).",
+      "invalidStatus": "Status inválido.",
+      "invalidId": "ID de item inválido.",
+      "notFound": "Item não encontrado.",
+      "nothingToUpdate": "Nada para atualizar.",
+      "createFailed": "Não foi possível criar o item.",
+      "updateFailed": "Não foi possível atualizar o item.",
+      "deleteFailed": "Não foi possível remover o item.",
+      "loadFailed": "Não foi possível carregar os items.",
+      "forbidden": "Você não tem permissão para alterar este item."
+    },
+    "profile": {
+      "nameRequired": "Informe seu nome.",
+      "nameTooLong": "Nome muito longo (máx. 120 caracteres).",
+      "avatarInvalid": "Imagem inválida. Use JPG, PNG ou WebP.",
+      "avatarUrlInvalid": "URL da imagem inválida.",
+      "avatarUrlTooLong": "URL da imagem muito longa.",
+      "invalidNewEmail": "Novo email inválido.",
+      "sameEmail": "O novo email é igual ao atual.",
+      "confirmEmailMismatch": "A confirmação de email não confere.",
+      "emailUnavailable": "Este email já está em uso.",
+      "updateNameFailed": "Não foi possível atualizar seu nome.",
+      "updateAvatarFailed": "Não foi possível atualizar sua foto.",
+      "updatePasswordFailed": "Não foi possível atualizar sua senha.",
+      "updateEmailFailed": "Não foi possível atualizar seu email.",
+      "emailAlreadyUsed": "Este email já está em uso por outra conta.",
+      "lastAdminCannotDelete": "Você é o último administrador ativo e não pode excluir sua própria conta. Promova outro admin antes.",
+      "deleteAccountFailed": "Não foi possível excluir sua conta.",
+      "newPasswordSameAsCurrent": "A nova senha deve ser diferente da atual."
+    },
+    "users": {
+      "userIdRequired": "ID do usuário é obrigatório.",
+      "invalidUserId": "ID do usuário inválido.",
+      "invalidAction": "Ação inválida.",
+      "notFound": "Usuário não encontrado.",
+      "loadFailed": "Não foi possível carregar os usuários.",
+      "loadRolesFailed": "Não foi possível carregar os papéis.",
+      "loadTargetFailed": "Não foi possível carregar o usuário.",
+      "verifyFailed": "Não foi possível verificar o usuário.",
+      "adminCountFailed": "Não foi possível contar administradores.",
+      "cannotDemoteSelf": "Você não pode remover seu próprio papel de admin.",
+      "alreadyActive": "Usuário já está ativo.",
+      "alreadyDeactivated": "Usuário já está desativado.",
+      "confirmRequired": "Confirmação obrigatória.",
+      "promoteFailed": "Não foi possível promover o usuário.",
+      "demoteFailed": "Não foi possível remover o admin.",
+      "deactivateFailed": "Não foi possível desativar o usuário.",
+      "reactivateFailed": "Não foi possível reativar o usuário.",
+      "cannotActOnSelf": "Você não pode realizar esta ação na sua própria conta.",
+      "cannotRemoveLastActiveAdmin": "Não é possível remover o último administrador global ativo.",
+      "deleteFailed": "Não foi possível excluir o usuário."
+    },
+    "admin": {
+      "statsFailed": "Não foi possível carregar as métricas globais."
+    },
+    "dashboard": {
+      "statsFailed": "Não foi possível carregar as métricas."
+    },
+    "terms": {
+      "acceptFailed": "Não foi possível registrar o aceite dos termos."
+    },
+    "reviews": {
+      "quoteRequired": "Pedido inválido para avaliação.",
+      "ratingInvalid": "Selecione uma nota de 1 a 5 estrelas.",
+      "commentTooLong": "Comentário muito longo (máx. 1000 caracteres).",
+      "quoteNotFound": "Pedido não encontrado.",
+      "quoteNotClosed": "Você só pode avaliar depois de encerrar o pedido.",
+      "alreadyExists": "Você já avaliou este pedido.",
+      "createFailed": "Não foi possível salvar sua avaliação.",
+      "loadFailed": "Não foi possível carregar a avaliação.",
+      "loadQuoteFailed": "Não foi possível carregar o pedido.",
+      "professionalRequired": "Profissional inválido.",
+      "listFailed": "Não foi possível carregar as avaliações."
+    },
+    "invalidAction": "Ação inválida.",
+    "unexpected": "Erro inesperado. Tente novamente."
+  }
+}

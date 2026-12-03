@@ -1,0 +1,65 @@
+import js from "@eslint/js";
+import eslintPluginPrettier from "eslint-plugin-prettier/recommended";
+import globals from "globals";
+import reactHooks from "eslint-plugin-react-hooks";
+import reactRefresh from "eslint-plugin-react-refresh";
+import tseslint from "typescript-eslint";
+
+export default tseslint.config(
+  { ignores: ["dist", ".output", ".vinxi"] },
+  {
+    extends: [js.configs.recommended, ...tseslint.configs.recommended],
+    files: ["**/*.{ts,tsx}"],
+    languageOptions: {
+      ecmaVersion: 2020,
+      globals: globals.browser,
+    },
+    plugins: {
+      "react-hooks": reactHooks,
+      "react-refresh": reactRefresh,
+    },
+    rules: {
+      ...reactHooks.configs.recommended.rules,
+      "react-refresh/only-export-components": ["warn", { allowConstantExport: true }],
+      "@typescript-eslint/no-unused-vars": "off",
+      // Enforce the project-wide UX rule: never use native browser dialogs.
+      // Use sonner `toast(...)` for notifications and shadcn `AlertDialog` /
+      // `Dialog` for confirmations and destructive actions.
+      "no-alert": "error",
+      "no-restricted-globals": [
+        "error",
+        {
+          name: "alert",
+          message: "Use sonner toast() for notifications instead of window.alert.",
+        },
+        {
+          name: "confirm",
+          message: "Use shadcn AlertDialog for confirmations instead of window.confirm.",
+        },
+        {
+          name: "prompt",
+          message: "Use a shadcn Dialog with an Input instead of window.prompt.",
+        },
+      ],
+      "no-restricted-properties": [
+        "error",
+        {
+          object: "window",
+          property: "alert",
+          message: "Use sonner toast() for notifications instead of window.alert.",
+        },
+        {
+          object: "window",
+          property: "confirm",
+          message: "Use shadcn AlertDialog for confirmations instead of window.confirm.",
+        },
+        {
+          object: "window",
+          property: "prompt",
+          message: "Use a shadcn Dialog with an Input instead of window.prompt.",
+        },
+      ],
+    },
+  },
+  eslintPluginPrettier,
+);

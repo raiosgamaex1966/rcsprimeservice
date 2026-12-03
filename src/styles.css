@@ -1,0 +1,228 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-glow: var(--primary-glow);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
+}
+
+:root {
+  --radius: 0.625rem;
+
+  /* Warm Beige Canvas + Noir Ink (RCS Design System) */
+  --background: #efece6;
+  --foreground: #161413;
+
+  --card: #ffffff;
+  --card-foreground: #161413;
+  --popover: #ffffff;
+  --popover-foreground: #161413;
+
+  /* Primary: Tangerina RCS */
+  --primary: #d94e28;
+  --primary-foreground: #ffffff;
+  --primary-soft: #fcece6;
+  --primary-glow: #d94e28;
+
+  --secondary: #f7f5f0;
+  --secondary-foreground: #161413;
+  --muted: #e6e1d7;
+  --muted-foreground: #5c5752;
+  --accent: #fcece6;
+  --accent-foreground: #a83819;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --success: #0f766e;
+  --warning: #b45309;
+
+  --whatsapp: #16a34a;
+  --whatsapp-foreground: #ffffff;
+
+  --border: #e0dad0;
+  --input: #dcd5c9;
+  --ring: #d94e28;
+
+  /* Sombras refinadas sobre Warm Beige */
+  --shadow-sm: 0 1px 2px 0 rgba(22, 20, 19, 0.04);
+  --shadow-md: 0 6px 18px -4px rgba(22, 20, 19, 0.07);
+  --shadow-lg: 0 14px 36px -6px rgba(22, 20, 19, 0.1);
+  --shadow-glow: 0 0 0 1px rgba(217, 78, 40, 0.12), 0 8px 24px -6px rgba(217, 78, 40, 0.18);
+
+  /* Gradientes com identidade Tangerina + Warm Beige */
+  --gradient-subtle: linear-gradient(180deg, #ffffff, #f7f5f0);
+  --gradient-brand: linear-gradient(135deg, #d94e28, #b83d1c);
+  --gradient-brand-soft: linear-gradient(135deg, #fff8f5, #fcece6);
+  --gradient-hero: linear-gradient(180deg, #f7f5f0 0%, #efece6 100%);
+  --gradient-mesh: radial-gradient(at 50% 0%, rgba(217, 78, 40, 0.08) 0px, transparent 55%);
+
+  --chart-1: #d94e28;
+  --chart-2: #0f766e;
+  --chart-3: #b45309;
+  --chart-4: #5b3fd9;
+  --chart-5: #161413;
+
+  /* Noir Sidebar */
+  --sidebar: #161413;
+  --sidebar-foreground: #f5f2ec;
+  --sidebar-primary: #d94e28;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #282421;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #2a2623;
+  --sidebar-ring: #d94e28;
+}
+
+.dark {
+  --background: #11100f;
+  --foreground: #f5f2ec;
+
+  --card: #1c1a18;
+  --card-foreground: #f5f2ec;
+  --popover: #1c1a18;
+  --popover-foreground: #f5f2ec;
+
+  --primary: #e85d35;
+  --primary-foreground: #ffffff;
+  --primary-soft: rgba(217, 78, 40, 0.18);
+  --primary-glow: #e85d35;
+
+  --secondary: #24211e;
+  --secondary-foreground: #f5f2ec;
+  --muted: #24211e;
+  --muted-foreground: #a8a29b;
+  --accent: rgba(217, 78, 40, 0.18);
+  --accent-foreground: #ff9c7d;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --success: #14b8a6;
+  --warning: #f59e0b;
+
+  --whatsapp: #22c55e;
+  --whatsapp-foreground: #0b160e;
+
+  --border: #2c2825;
+  --input: #332e2a;
+  --ring: #e85d35;
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 6px 18px -4px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 14px 36px -6px rgba(0, 0, 0, 0.65);
+  --shadow-glow: 0 0 0 1px rgba(232, 93, 53, 0.2), 0 8px 24px -6px rgba(232, 93, 53, 0.25);
+
+  --gradient-subtle: linear-gradient(180deg, #1c1a18, #161413);
+  --gradient-brand: linear-gradient(135deg, #e85d35, #c94520);
+  --gradient-brand-soft: linear-gradient(135deg, rgba(232, 93, 53, 0.14), rgba(232, 93, 53, 0.06));
+  --gradient-hero: linear-gradient(180deg, #1a1816 0%, #11100f 100%);
+  --gradient-mesh: radial-gradient(at 50% 0%, rgba(232, 93, 53, 0.12) 0px, transparent 55%);
+
+  --chart-1: #e85d35;
+  --chart-2: #14b8a6;
+  --chart-3: #f59e0b;
+  --chart-4: #8b5cf6;
+  --chart-5: #f5f2ec;
+
+  --sidebar: #0e0d0c;
+  --sidebar-foreground: #f5f2ec;
+  --sidebar-primary: #e85d35;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #211e1c;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #24211e;
+  --sidebar-ring: #e85d35;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition:
+      background-color 250ms ease,
+      color 250ms ease;
+  }
+
+  ::selection {
+    background-color: oklch(from var(--primary) l c h / 0.25);
+    color: var(--foreground);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    body {
+      transition: none;
+    }
+  }
+}
+
+@layer utilities {
+  .bg-dot-pattern {
+    background-image: radial-gradient(
+      circle at 1px 1px,
+      color-mix(in oklab, var(--foreground) 8%, transparent) 1px,
+      transparent 0
+    );
+    background-size: 24px 24px;
+  }
+
+  .glass {
+    background-color: color-mix(in oklab, var(--card) 70%, transparent);
+    backdrop-filter: blur(12px) saturate(140%);
+    -webkit-backdrop-filter: blur(12px) saturate(140%);
+  }
+
+  .bg-hero-gradient {
+    background: var(--gradient-hero);
+  }
+}
