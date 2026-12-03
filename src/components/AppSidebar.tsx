@@ -36,6 +36,7 @@ import { cn } from "@/lib/utils";
 
 type NavItem = {
   titleKey: string;
+  fallback?: string;
   url: string;
   icon: typeof LayoutDashboard;
   exact?: boolean;
@@ -44,7 +45,7 @@ type NavItem = {
 const baseNavItems: readonly NavItem[] = [
   { titleKey: "nav.dashboard", url: "/dashboard", icon: LayoutDashboard, exact: true },
   { titleKey: "nav.search", url: "/buscar", icon: Search },
-  { titleKey: "nav.jobs", url: "/pedidos", icon: ClipboardList },
+  { titleKey: "nav.jobs", fallback: "Pedidos em aberto", url: "/pedidos", icon: ClipboardList },
   { titleKey: "nav.profile", url: "/profile", icon: UserCircle, exact: true },
 ] as const;
 
@@ -107,7 +108,9 @@ export function AppSidebar() {
 
   const renderNavItem = (item: NavItem) => {
     const active = isActive(item.url, item.exact);
-    const title = t(item.titleKey);
+    const title = item.fallback
+      ? t(item.titleKey, { defaultValue: item.fallback })
+      : t(item.titleKey);
     return (
       <SidebarMenuItem key={item.titleKey}>
         <SidebarMenuButton
