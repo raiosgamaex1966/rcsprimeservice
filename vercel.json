@@ -1,12 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "npm run build",
+  "buildCommand": "npm run build && node -e \"try{require('fs').unlinkSync('dist/client/index.html')}catch{}\"",
   "outputDirectory": "dist/client",
   "rewrites": [
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "source": "/((?!api/|assets/|icon\\.svg|manifest\\.json|og-image\\.jpg|robots\\.txt|sitemap\\.xml).*)",
+      "destination": "/api/ssr"
     }
   ]
 }
