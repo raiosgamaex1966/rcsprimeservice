@@ -8,7 +8,9 @@
 //   • Hreflang `pt-BR` + `x-default`.
 //   • Suporte a JSON-LD por rota (BreadcrumbList, Person, etc.).
 
-export const SITE_URL = "https://rcsprimeproservice.com.br";
+export const SITE_URL =
+  (typeof import.meta !== "undefined" && import.meta.env?.VITE_SITE_URL) ||
+  "https://rcsprimeservice.vercel.app";
 export const SITE_NAME = "RCS Prime Service";
 export const TWITTER_HANDLE = "@rcsprimepro";
 export const DEFAULT_LOCALE = "pt_BR";
@@ -32,9 +34,7 @@ export type SeoInput = {
 };
 
 type MetaTag =
-  | { title: string }
-  | { name: string; content: string }
-  | { property: string; content: string };
+  { title: string } | { name: string; content: string } | { property: string; content: string };
 
 type LinkTag = { rel: string; href: string; hrefLang?: string; type?: string };
 
