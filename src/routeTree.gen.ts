@@ -13,6 +13,7 @@ import { Route as TermsRouteImport } from './routes/terms'
 import { Route as SignupRouteImport } from './routes/signup'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as PedidosRouteImport } from './routes/pedidos'
 import { Route as LoginRouteImport } from './routes/login'
 import { Route as BuscarRouteImport } from './routes/buscar'
 import { Route as AccountDeactivatedRouteImport } from './routes/account-deactivated'
@@ -46,6 +47,11 @@ const ResetPasswordRoute = ResetPasswordRouteImport.update({
 const PrivacyRoute = PrivacyRouteImport.update({
   id: '/privacy',
   path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PedidosRoute = PedidosRouteImport.update({
+  id: '/pedidos',
+  path: '/pedidos',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LoginRoute = LoginRouteImport.update({
@@ -128,6 +134,7 @@ export interface FileRoutesByFullPath {
   '/account-deactivated': typeof AccountDeactivatedRoute
   '/buscar': typeof BuscarRoute
   '/login': typeof LoginRoute
+  '/pedidos': typeof PedidosRoute
   '/privacy': typeof PrivacyRoute
   '/reset-password': typeof ResetPasswordRoute
   '/signup': typeof SignupRoute
@@ -147,6 +154,7 @@ export interface FileRoutesByTo {
   '/account-deactivated': typeof AccountDeactivatedRoute
   '/buscar': typeof BuscarRoute
   '/login': typeof LoginRoute
+  '/pedidos': typeof PedidosRoute
   '/privacy': typeof PrivacyRoute
   '/reset-password': typeof ResetPasswordRoute
   '/signup': typeof SignupRoute
@@ -168,6 +176,7 @@ export interface FileRoutesById {
   '/account-deactivated': typeof AccountDeactivatedRoute
   '/buscar': typeof BuscarRoute
   '/login': typeof LoginRoute
+  '/pedidos': typeof PedidosRoute
   '/privacy': typeof PrivacyRoute
   '/reset-password': typeof ResetPasswordRoute
   '/signup': typeof SignupRoute
@@ -189,6 +198,7 @@ export interface FileRouteTypes {
     | '/account-deactivated'
     | '/buscar'
     | '/login'
+    | '/pedidos'
     | '/privacy'
     | '/reset-password'
     | '/signup'
@@ -208,6 +218,7 @@ export interface FileRouteTypes {
     | '/account-deactivated'
     | '/buscar'
     | '/login'
+    | '/pedidos'
     | '/privacy'
     | '/reset-password'
     | '/signup'
@@ -228,6 +239,7 @@ export interface FileRouteTypes {
     | '/account-deactivated'
     | '/buscar'
     | '/login'
+    | '/pedidos'
     | '/privacy'
     | '/reset-password'
     | '/signup'
@@ -249,6 +261,7 @@ export interface RootRouteChildren {
   AccountDeactivatedRoute: typeof AccountDeactivatedRoute
   BuscarRoute: typeof BuscarRoute
   LoginRoute: typeof LoginRoute
+  PedidosRoute: typeof PedidosRoute
   PrivacyRoute: typeof PrivacyRoute
   ResetPasswordRoute: typeof ResetPasswordRoute
   SignupRoute: typeof SignupRoute
@@ -284,6 +297,13 @@ declare module '@tanstack/react-router' {
       path: '/privacy'
       fullPath: '/privacy'
       preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pedidos': {
+      id: '/pedidos'
+      path: '/pedidos'
+      fullPath: '/pedidos'
+      preLoaderRoute: typeof PedidosRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/login': {
@@ -420,6 +440,7 @@ const rootRouteChildren: RootRouteChildren = {
   AccountDeactivatedRoute: AccountDeactivatedRoute,
   BuscarRoute: BuscarRoute,
   LoginRoute: LoginRoute,
+  PedidosRoute: PedidosRoute,
   PrivacyRoute: PrivacyRoute,
   ResetPasswordRoute: ResetPasswordRoute,
   SignupRoute: SignupRoute,

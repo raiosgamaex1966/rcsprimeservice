@@ -347,6 +347,9 @@ export function PublicHeader() {
           <Link to="/buscar" className="hover:text-primary">
             Profissionais
           </Link>
+          <Link to="/pedidos" className="hover:text-primary">
+            Pedidos abertos
+          </Link>
         </nav>
         <div className="flex items-center gap-2">
           <ThemeToggle />
@@ -398,6 +401,11 @@ export function PublicFooter() {
               <li>
                 <Link to="/buscar" className="hover:text-primary">
                   Buscar profissional
+                </Link>
+              </li>
+              <li>
+                <Link to="/pedidos" className="hover:text-primary">
+                  Pedidos em aberto
                 </Link>
               </li>
               <li>

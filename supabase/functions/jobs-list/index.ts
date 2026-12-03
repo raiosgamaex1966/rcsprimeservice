@@ -23,10 +23,13 @@ Deno.serve(async (req) => {
     .range(from, to);
 
   if (body.search?.trim()) {
-    const term = `%${body.search.trim()}%`;
-    q = q.or(`title.ilike.${term},description.ilike.${term}`);
+    const clean = body.search.trim().replace(/[,()]/g, " ").replace(/[%_]/g, "\\$&").trim();
+    if (clean) {
+      const term = `%${clean}%`;
+      q = q.or(`title.ilike.${term},description.ilike.${term}`);
+    }
   }
-  if (body.city) q = q.ilike("city", `%${body.city}%`);
+  if (body.city?.trim()) q = q.ilike("city", `%${body.city.trim().replace(/[%_]/g, "\\$&")}%`);
   if (body.state) q = q.eq("state", body.state.toUpperCase());
   if (body.type) q = q.eq("job_type", body.type);
 

@@ -1,6 +1,16 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { Search, Wrench, Mail, MessageCircle, Briefcase, Users, Loader2, Star } from "lucide-react";
+import {
+  Search,
+  Wrench,
+  Mail,
+  MessageCircle,
+  Briefcase,
+  Users,
+  Loader2,
+  Star,
+  ClipboardList,
+} from "lucide-react";
 import { toast } from "sonner";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -27,6 +37,7 @@ import { DataPagination } from "@/components/DataPagination";
 import { ReviewDialog } from "@/components/ReviewDialog";
 import { callFn } from "@/lib/api";
 import { useAuth } from "@/auth/AuthProvider";
+import { supabase } from "@/integrations/supabase/client";
 import type { Professional, ServiceQuote } from "@/lib/types";
 
 export const Route = createFileRoute("/_authenticated/dashboard")({
@@ -83,16 +94,29 @@ function statusLabel(s: string) {
 function ClientDashboard() {
   return (
     <>
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid gap-4 sm:grid-cols-3">
         <Link to="/buscar">
-          <Card className="group flex items-start gap-4 p-6 transition-all hover:border-primary/40 hover:shadow-[var(--shadow-md)]">
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-soft text-primary">
+          <Card className="group flex h-full items-start gap-4 p-6 transition-all hover:border-primary/40 hover:shadow-[var(--shadow-md)]">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary-soft text-primary">
               <Search className="h-6 w-6" />
             </div>
             <div>
               <h3 className="font-semibold">Buscar profissionais</h3>
               <p className="text-sm text-muted-foreground">
                 Encontre o profissional ideal na sua cidade
+              </p>
+            </div>
+          </Card>
+        </Link>
+        <Link to="/pedidos">
+          <Card className="group flex h-full items-start gap-4 p-6 transition-all hover:border-primary/40 hover:shadow-[var(--shadow-md)]">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary-soft text-primary">
+              <ClipboardList className="h-6 w-6" />
+            </div>
+            <div>
+              <h3 className="font-semibold">Publicar pedido em aberto</h3>
+              <p className="text-sm text-muted-foreground">
+                Descreva o serviço e receba contato de profissionais
               </p>
             </div>
           </Card>
@@ -123,11 +147,13 @@ function QuotesListSection({
   title,
   mode,
   emptyText,
+  refreshTick = 0,
   renderItem,
 }: {
   title: string;
   mode: "client" | "professional";
   emptyText: string;
+  refreshTick?: number;
   renderItem: (q: ServiceQuote, replace: (next: ServiceQuote) => void) => React.ReactNode;
 }) {
   const [quotes, setQuotes] = useState<ServiceQuote[]>([]);
@@ -149,7 +175,7 @@ function QuotesListSection({
       setTotal(r.data?.total ?? 0);
       setLoading(false);
     });
-  }, [mode, page, pageSize, sort]);
+  }, [mode, page, pageSize, sort, refreshTick]);
 
   const replaceOne = (next: ServiceQuote) =>
     setQuotes((prev) => prev.map((x) => (x.id === next.id ? next : x)));
@@ -342,6 +368,7 @@ function ClientQuoteRow({
 function ProfessionalDashboard() {
   const [pro, setPro] = useState<Professional | null>(null);
   const [loadingPro, setLoadingPro] = useState(true);
+  const [quotesRefreshTick, setQuotesRefreshTick] = useState(0);
 
   useEffect(() => {
     callFn<Professional>("professionals-me").then((p) => {
@@ -349,6 +376,37 @@ function ProfessionalDashboard() {
       setLoadingPro(false);
     });
   }, []);
+
+  // Notificação em tempo real quando um cliente envia um novo orçamento
+  useEffect(() => {
+    if (!pro?.id) return;
+    const channel = supabase
+      .channel(`pro-quotes-${pro.id}`)
+      .on(
+        "postgres_changes",
+        {
+          event: "INSERT",
+          schema: "public",
+          table: "service_quotes",
+          filter: `professional_id=eq.${pro.id}`,
+        },
+        (payload) => {
+          const clientName =
+            typeof (payload.new as { client_name?: unknown })?.client_name === "string"
+              ? (payload.new as { client_name: string }).client_name
+              : "Um cliente";
+          toast.success("Novo pedido de orçamento recebido!", {
+            description: `${clientName} acabou de solicitar um orçamento.`,
+          });
+          setQuotesRefreshTick((t) => t + 1);
+        },
+      )
+      .subscribe();
+
+    return () => {
+      void supabase.removeChannel(channel);
+    };
+  }, [pro?.id]);
 
   return (
     <>
@@ -420,6 +478,7 @@ function ProfessionalDashboard() {
       <QuotesListSection
         title="Pedidos de orçamento recebidos"
         mode="professional"
+        refreshTick={quotesRefreshTick}
         emptyText="Nenhum pedido recebido ainda. Quando alguém solicitar orçamento, aparece aqui."
         renderItem={(q, replace) => <ProQuoteRow key={q.id} quote={q} onReplace={replace} />}
       />

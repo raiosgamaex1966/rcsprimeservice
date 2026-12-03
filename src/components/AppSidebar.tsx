@@ -10,6 +10,7 @@ import {
   Briefcase,
   Store,
   ContactRound,
+  ClipboardList,
 } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import {
@@ -43,6 +44,7 @@ type NavItem = {
 const baseNavItems: readonly NavItem[] = [
   { titleKey: "nav.dashboard", url: "/dashboard", icon: LayoutDashboard, exact: true },
   { titleKey: "nav.search", url: "/buscar", icon: Search },
+  { titleKey: "nav.jobs", url: "/pedidos", icon: ClipboardList },
   { titleKey: "nav.profile", url: "/profile", icon: UserCircle, exact: true },
 ] as const;
 
