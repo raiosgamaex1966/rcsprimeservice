@@ -24,9 +24,9 @@ import { ThemeToggle } from "@/components/theme/ThemeToggle";
 import { useAuth } from "@/auth/AuthProvider";
 
 const seo = buildSeo({
-  title: "RCS Prime ProService — Profissionais de confiança perto de você",
+  title: "RCS Prime Service — Profissionais de confiança perto de você",
   description:
-    "Pedreiros, eletricistas, encanadores, pintores e serviços no RCS Prime ProService. Fale direto pelo WhatsApp, com avaliações reais e sem taxas.",
+    "Pedreiros, eletricistas, encanadores, pintores e serviços no RCS Prime Service. Fale direto pelo WhatsApp, com avaliações reais e sem taxas.",
   path: "/",
   fullSnippet: true,
 });
@@ -107,14 +107,10 @@ function LandingPage() {
     <div className="min-h-screen bg-background">
       <PublicHeader />
 
-      <section className="relative overflow-hidden border-b border-border/70 bg-hero-gradient text-foreground">
-        <div className="absolute inset-0 bg-dot-pattern opacity-15" />
-        <div
-          className="pointer-events-none absolute inset-0"
-          style={{ background: "var(--gradient-mesh)" }}
-        />
-        <div className="relative mx-auto w-full max-w-6xl px-4 py-20 text-center sm:py-28">
-          <Badge className="mb-6 border-primary/25 bg-primary-soft px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-primary hover:bg-primary-soft">
+      <section className="relative overflow-hidden bg-hero-gradient text-foreground">
+        <div className="absolute inset-0 bg-dot-pattern opacity-10" />
+        <div className="relative mx-auto w-full max-w-6xl px-4 py-24 text-center sm:py-32">
+          <Badge className="mb-6 border-primary/20 bg-primary/10 text-primary hover:bg-primary/20">
             Profissionais confiáveis · Perto de você
           </Badge>
           <h1 className="text-5xl font-extrabold tracking-tight sm:text-7xl">
@@ -122,7 +118,7 @@ function LandingPage() {
             <br className="hidden sm:block" /> para sua casa
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-xl text-muted-foreground">
-            Pedreiros, eletricistas, encanadores, pintores e serviços no RCS Prime ProService — fale
+            Pedreiros, eletricistas, encanadores, pintores e serviços no RCS Prime Service — fale
             direto pelo WhatsApp, sem taxas escondidas.
           </p>
 
@@ -342,7 +338,7 @@ export function PublicHeader() {
           >
             <Wrench className="h-5 w-5" />
           </div>
-          <span className="text-lg font-bold">RCS Prime ProService</span>
+          <span className="text-lg font-bold">RCS Prime Service</span>
         </Link>
         <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
           <Link to="/" className="hover:text-primary">
@@ -392,7 +388,7 @@ export function PublicFooter() {
               >
                 <Wrench className="h-4 w-4 text-white" />
               </div>
-              <span className="font-bold">RCS Prime ProService</span>
+              <span className="font-bold">RCS Prime Service</span>
             </div>
             <p className="text-sm opacity-80">Profissionais confiáveis perto de você.</p>
           </div>
@@ -433,7 +429,7 @@ export function PublicFooter() {
           </div>
         </div>
         <div className="mt-10 border-t border-sidebar-border pt-6 text-center text-xs opacity-70">
-          © {new Date().getFullYear()} RCS Prime ProService. Todos os direitos reservados.
+          © {new Date().getFullYear()} RCS Prime Service. Todos os direitos reservados.
         </div>
       </div>
     </footer>
@@ -442,7 +438,7 @@ export function PublicFooter() {
 
 function ProfessionalCard({ pro }: { pro: Professional }) {
   const wppLink = pro.whatsapp
-    ? `https://wa.me/${pro.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(`Olá ${pro.display_name}, vi seu perfil no RCS Prime ProService.`)}`
+    ? `https://wa.me/${pro.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(`Olá ${pro.display_name}, vi seu perfil no RCS Prime Service.`)}`
     : null;
   return (
     <Card className="flex flex-col h-full overflow-hidden p-6 border-border/40 shadow-sm transition-all duration-300 hover:border-primary/30 hover:shadow-md hover:-translate-y-1">
@@ -455,7 +451,7 @@ function ProfessionalCard({ pro }: { pro: Professional }) {
           )}
           {pro.is_online && (
             <span
-              title="Online agora"
+              title="Disponível agora"
               className="absolute bottom-0 right-0 h-3.5 w-3.5 rounded-full border-2 border-card bg-success"
             />
           )}

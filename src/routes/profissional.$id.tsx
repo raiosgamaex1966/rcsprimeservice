@@ -27,7 +27,7 @@ import { fetchReviewsSWR, prefetchReviews, peekReviews } from "@/lib/reviewsCach
 import { buildSeo, SITE_URL, breadcrumbJsonLd } from "@/lib/seo";
 
 const baseSeo = buildSeo({
-  title: "Perfil do profissional — RCS Prime ProService",
+  title: "Perfil do profissional — RCS Prime Service",
   description:
     "Veja o perfil, avaliações e contato direto via WhatsApp do profissional. Solicite seu orçamento sem compromisso.",
   path: "/profissional",
@@ -49,7 +49,7 @@ export const Route = createFileRoute("/profissional/$id")({
       ?.name;
     const seo = pro
       ? buildSeo({
-          title: `${pro.display_name}${cat ? ` — ${cat}` : ""} | RCS Prime ProService`,
+          title: `${pro.display_name}${cat ? ` — ${cat}` : ""} | RCS Prime Service`,
           description:
             pro.headline || pro.bio || `Profissional ${cat ?? ""} em ${pro.city ?? "sua região"}.`,
           path: `/profissional/${params.id}`,
@@ -134,10 +134,7 @@ function ProfessionalDetail() {
     if (!pro || typeof document === "undefined") return;
     const proUrl = `${SITE_URL}/profissional/${pro.id}`;
     const cat = (pro as Professional & { categories?: { name?: string } }).categories?.name;
-    const title = `${pro.display_name}${cat ? ` — ${cat}` : ""} | RCS Prime ProService`.slice(
-      0,
-      60,
-    );
+    const title = `${pro.display_name}${cat ? ` — ${cat}` : ""} | RCS Prime Service`.slice(0, 60);
     const desc = (
       pro.headline ||
       pro.bio ||
@@ -229,7 +226,7 @@ function ProfessionalDetail() {
   }
 
   const wppLink = pro.whatsapp
-    ? `https://wa.me/${pro.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(`Olá ${pro.display_name}, vi seu perfil no RCS Prime ProService.`)}`
+    ? `https://wa.me/${pro.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(`Olá ${pro.display_name}, vi seu perfil no RCS Prime Service.`)}`
     : null;
 
   return (
@@ -251,7 +248,7 @@ function ProfessionalDetail() {
                 {pro.is_featured && <Badge>Destaque</Badge>}
                 {pro.is_online && (
                   <Badge variant="outline" className="border-success text-success">
-                    Online
+                    Disponível agora
                   </Badge>
                 )}
               </div>

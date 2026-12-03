@@ -96,7 +96,7 @@
     "noAccount": "Don't have an account?",
     "hasAccount": "Already have an account?",
     "welcomeBack": "Welcome back!",
-    "workspaceCreated": "Account created! Welcome to RCS Prime ProService.",
+    "workspaceCreated": "Account created! Welcome to RCS Prime Service.",
     "termsAccept": "I have read and agree to the <terms>Terms of Service</terms> and the <privacy>Privacy Policy</privacy>.",
     "blockedPasswords": "Common or breached passwords are automatically blocked.",
     "recoverPassword": "Recover password",
@@ -166,7 +166,7 @@
   },
   "dashboard": {
     "title": "Dashboard",
-    "subtitle": "Overview of your RCS Prime ProService.",
+    "subtitle": "Overview of your RCS Prime Service.",
     "totalItems": "Total items",
     "active": "Active",
     "archived": "Archived",
@@ -174,16 +174,16 @@
     "globalMetrics": "Global metrics",
     "globalMetricsDesc": "Consolidated view of the whole platform — visible only to global admins.",
     "globalAdmin": "Global admin",
-    "workspaces": "RCS Prime ProService",
+    "workspaces": "RCS Prime Service",
     "activeUsers": "Active users",
     "deactivatedUsers": "Deactivated",
     "globalAdmins": "Global admins",
     "welcome": "Welcome 👋",
-    "welcomeBody": "This is your isolated RCS Prime ProService. All operations go through Edge Functions with JWT verification and tenant isolation. Open <strong>Items</strong> in the sidebar to start creating records."
+    "welcomeBody": "This is your isolated RCS Prime Service. All operations go through Edge Functions with JWT verification and tenant isolation. Open <strong>Items</strong> in the sidebar to start creating records."
   },
   "items": {
     "title": "Items",
-    "subtitle": "Manage records in your RCS Prime ProService.",
+    "subtitle": "Manage records in your RCS Prime Service.",
     "new": "New item",
     "edit": "Edit item",
     "searchPlaceholder": "Search by title…",
@@ -253,7 +253,7 @@
     "dangerZone": "Danger zone",
     "deleteAccount": "Delete my account",
     "deleteAccountTitle": "Permanently delete account",
-    "deleteAccountDesc": "This action removes your account and all your RCS Prime ProService data. It cannot be undone.",
+    "deleteAccountDesc": "This action removes your account and all your RCS Prime Service data. It cannot be undone.",
     "deleteConfirmEmail": "Type your email to confirm",
     "deleteConfirmButton": "Delete permanently",
     "toasts": {
@@ -282,14 +282,14 @@
   "admin": {
     "users": {
       "title": "Users",
-      "subtitle": "Platform view — all users and RCS Prime ProService. Promote admins, deactivate or delete accounts.",
+      "subtitle": "Platform view — all users and RCS Prime Service. Promote admins, deactivate or delete accounts.",
       "searchPlaceholder": "Search by name or email…",
       "total": "Total: <strong>{{count}}</strong> user(s)",
       "you": "(you)",
       "noUsers": "No users yet.",
       "columns": {
         "user": "User",
-        "workspace": "RCS Prime ProService",
+        "workspace": "RCS Prime Service",
         "registeredAt": "Registered at",
         "status": "Status",
         "role": "Role",
@@ -323,9 +323,9 @@
       },
       "dialogs": {
         "promoteTitle": "Promote to global admin?",
-        "promoteDesc": "{{name}} will have access to every RCS Prime ProService on the platform.",
+        "promoteDesc": "{{name}} will have access to every RCS Prime Service on the platform.",
         "demoteTitle": "Remove global admin?",
-        "demoteDesc": "{{name}} will lose global access but remain owner of their own RCS Prime ProService.",
+        "demoteDesc": "{{name}} will lose global access but remain owner of their own RCS Prime Service.",
         "deactivateTitle": "Deactivate account?",
         "deactivateDesc": "{{name}} will no longer be able to sign in. Data is preserved.",
         "reactivateTitle": "Reactivate account?",
@@ -344,7 +344,7 @@
     },
     "settings": {
       "title": "Settings",
-      "subtitle": "Global platform settings. Changes affect all RCS Prime ProService.",
+      "subtitle": "Global platform settings. Changes affect all RCS Prime Service.",
       "allowRegistration": "Allow new user sign up",
       "allowRegistrationDesc": "When disabled, the sign up page is unavailable and new signup attempts are blocked by the server. Existing logins keep working normally.",
       "lastUpdated": "Last updated: {{date}}",
@@ -379,7 +379,7 @@
   "branding": {
     "title": "Branding",
     "badge": "White-label",
-    "subtitle": "Define your RCS Prime ProService identity. Changes apply immediately to every member of this RCS Prime ProService.",
+    "subtitle": "Define your RCS Prime Service identity. Changes apply immediately to every member of this RCS Prime Service.",
     "companyName": "Company name",
     "companyPlaceholder": "E.g.: Acme Tech",
     "primaryColor": "Primary color",
@@ -401,13 +401,13 @@
     "softBadge": "Soft",
     "exampleLink": "Example link",
     "activeHighlight": "Active state / highlight in brand color.",
-    "permissionDenied": "Only the <strong>owner</strong> of the RCS Prime ProService or a <strong>global admin</strong> can edit branding.",
+    "permissionDenied": "Only the <strong>owner</strong> of the RCS Prime Service or a <strong>global admin</strong> can edit branding.",
     "backToDashboard": "Back to dashboard",
     "toasts": {
       "permissionFailed": "Could not verify your permissions.",
       "invalidFormat": "Invalid format. Use PNG, JPG, WebP or SVG.",
       "imageTooLarge": "Image too large. Max: 1MB.",
-      "noWorkspace": "RCS Prime ProService not identified.",
+      "noWorkspace": "RCS Prime Service not identified.",
       "uploadFailed": "Failed to upload logo.",
       "logoUploaded": "Logo uploaded. Click Save to apply.",
       "nameRange": "Company name must be between 1 and 80 characters.",
@@ -420,7 +420,7 @@
     "metaTitle": "Account deactivated",
     "metaDesc": "Your account was deactivated by an administrator. Get in touch to restore access.",
     "title": "Your account has been deactivated",
-    "body": "Access to your account has been suspended by a platform administrator. Active sessions were terminated and your RCS Prime ProService data is preserved.",
+    "body": "Access to your account has been suspended by a platform administrator. Active sessions were terminated and your RCS Prime Service data is preserved.",
     "loadingDetails": "Loading details…",
     "reasonLabel": "Reason provided",
     "nextSteps": "Next steps",
@@ -462,22 +462,22 @@
     "configureCookies": "Configure cookies"
   },
   "privacy": {
-    "metaTitle": "Privacy Policy — RCS Prime ProService",
-    "metaDesc": "RCS Prime ProService's Privacy Policy: how we collect, use, store and protect your personal data.",
+    "metaTitle": "Privacy Policy — RCS Prime Service",
+    "metaDesc": "RCS Prime Service's Privacy Policy: how we collect, use, store and protect your personal data.",
     "title": "Privacy Policy",
     "lastUpdated": "Last updated: {{date}}",
     "seeAlso": "See also the <link>Terms of Service</link>.",
     "sections": {
       "who": {
         "title": "1. Who we are",
-        "body": "RCS Prime ProService is a multi-tenant SaaS platform. This Policy describes how we handle your personal data in compliance with LGPD and international practices such as GDPR."
+        "body": "RCS Prime Service is a multi-tenant SaaS platform. This Policy describes how we handle your personal data in compliance with LGPD and international practices such as GDPR."
       },
       "data": {
         "title": "2. Data we collect",
         "intro": "We only collect what is necessary to operate the Service:",
         "registrationLabel": "Sign up",
         "registration": "full name, email and password (stored securely in hashed form).",
-        "workspaceLabel": "RCS Prime ProService content",
+        "workspaceLabel": "RCS Prime Service content",
         "workspace": "items, descriptions and metadata you create inside the platform.",
         "usageLabel": "Usage data",
         "usage": "access logs, IP address, browser type and timestamps used for security and diagnostics.",
@@ -488,7 +488,7 @@
       "usage": {
         "title": "3. How we use your data",
         "item1": "Operate, maintain and improve the platform;",
-        "item2": "Authenticate you and isolate your RCS Prime ProService from others;",
+        "item2": "Authenticate you and isolate your RCS Prime Service from others;",
         "item3": "Detect fraud, abuse and Terms violations;",
         "item4": "Communicate important Service updates;",
         "item5": "Comply with applicable legal, regulatory and judicial obligations."
@@ -551,19 +551,19 @@
     }
   },
   "terms": {
-    "metaTitle": "Terms of Service — RCS Prime ProService",
-    "metaDesc": "RCS Prime ProService's Terms of Service: usage rules, accounts, content, intellectual property, limitations and termination.",
+    "metaTitle": "Terms of Service — RCS Prime Service",
+    "metaDesc": "RCS Prime Service's Terms of Service: usage rules, accounts, content, intellectual property, limitations and termination.",
     "title": "Terms of Service",
     "lastUpdated": "Last updated: {{date}}",
     "seeAlso": "See also the <link>Privacy Policy</link>.",
     "sections": {
       "acceptance": {
         "title": "1. Acceptance of Terms",
-        "body": "By creating an account or using the RCS Prime ProService platform (the \"Service\"), you confirm that you have read, understood and fully agreed to these Terms of Service (the \"Terms\") and the <privacyLink>Privacy Policy</privacyLink>. If you do not agree, do not use the Service."
+        "body": "By creating an account or using the RCS Prime Service platform (the \"Service\"), you confirm that you have read, understood and fully agreed to these Terms of Service (the \"Terms\") and the <privacyLink>Privacy Policy</privacyLink>. If you do not agree, do not use the Service."
       },
       "service": {
         "title": "2. Service description",
-        "body": "RCS Prime ProService is a multi-tenant SaaS platform that allows users to organize data in isolated panels, manage items and collaborate within their own environment. The Service is provided \"as is\" and may evolve, be updated or have features changed at any time."
+        "body": "RCS Prime Service is a multi-tenant SaaS platform that allows users to organize data in isolated panels, manage items and collaborate within their own environment. The Service is provided \"as is\" and may evolve, be updated or have features changed at any time."
       },
       "account": {
         "title": "3. Registration and account",
@@ -588,11 +588,11 @@
       },
       "intellectual": {
         "title": "6. Intellectual property",
-        "body": "All rights in the software, brand, design, source code and materials of RCS Prime ProService belong to their respective owners. These Terms do not grant any license to use our brand or intellectual property beyond what is necessary to use the Service."
+        "body": "All rights in the software, brand, design, source code and materials of RCS Prime Service belong to their respective owners. These Terms do not grant any license to use our brand or intellectual property beyond what is necessary to use the Service."
       },
       "payments": {
         "title": "7. Plans and payments",
-        "body": "RCS Prime ProService may offer free and paid plans. Any pricing, automatic renewals, refund policy and taxes will be disclosed at the time of purchase. Delays may suspend access until regularized."
+        "body": "RCS Prime Service may offer free and paid plans. Any pricing, automatic renewals, refund policy and taxes will be disclosed at the time of purchase. Delays may suspend access until regularized."
       },
       "suspension": {
         "title": "8. Suspension and termination",
@@ -600,7 +600,7 @@
       },
       "liability": {
         "title": "9. Limitation of liability",
-        "body": "To the fullest extent permitted by law, RCS Prime ProService is not liable for indirect damages, lost profits, data loss or Service interruptions. Total aggregate liability is limited to the amount effectively paid by you in the 12 months preceding the event."
+        "body": "To the fullest extent permitted by law, RCS Prime Service is not liable for indirect damages, lost profits, data loss or Service interruptions. Total aggregate liability is limited to the amount effectively paid by you in the 12 months preceding the event."
       },
       "changes": {
         "title": "10. Changes",

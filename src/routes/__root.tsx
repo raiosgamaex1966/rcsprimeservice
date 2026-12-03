@@ -34,9 +34,9 @@ function NotFoundComponent() {
 }
 
 const rootSeo = buildSeo({
-  title: "RCS Prime ProService — Profissionais de confiança perto de você",
+  title: "RCS Prime Service — Profissionais de confiança perto de você",
   description:
-    "Encontre profissionais, eletricistas, encanadores, pedreiros e pintores na sua região com RCS Prime ProService. Contato direto via WhatsApp, avaliações reais e orçamento sem compromisso.",
+    "Encontre profissionais, eletricistas, encanadores, pedreiros e pintores na sua região com RCS Prime Service. Contato direto via WhatsApp, avaliações reais e orçamento sem compromisso.",
   path: "/",
 });
 

@@ -9,7 +9,7 @@ import { useBranding, DEFAULT_PRODUCT_NAME } from "@/branding/BrandingProvider";
 
 /**
  * Split-screen auth layout — adaptado para o marketplace de profissionais
- * (RCS Prime ProService). O painel da esquerda comunica a proposta:
+ * (RCS Prime Service). O painel da esquerda comunica a proposta:
  * encontrar/oferecer serviços (encanador, eletricista, pintor, etc.) com
  * contato direto via WhatsApp e avaliações reais.
  */
@@ -73,7 +73,7 @@ export function AuthLayout({
           <p className="mt-4 text-sm leading-relaxed text-primary-foreground/80 xl:text-base">
             {t(
               "auth.heroSubheadline",
-              "Painéis isolados no RCS Prime ProService, segurança por padrão e uma experiência polida para você focar no que importa.",
+              "Painéis isolados no RCS Prime Service, segurança por padrão e uma experiência polida para você focar no que importa.",
             )}
           </p>
 

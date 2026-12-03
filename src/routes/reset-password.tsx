@@ -13,7 +13,7 @@ import { CheckCircle2, ShieldAlert, Loader2 } from "lucide-react";
 export const Route = createFileRoute("/reset-password")({
   head: () => ({
     meta: [
-      { title: "Redefinir senha — RCS Prime ProService" },
+      { title: "Redefinir senha — RCS Prime Service" },
       { name: "robots", content: "noindex, nofollow" },
     ],
   }),

@@ -9,10 +9,10 @@
 //   • Suporte a JSON-LD por rota (BreadcrumbList, Person, etc.).
 
 export const SITE_URL = "https://rcsprimeproservice.com.br";
-export const SITE_NAME = "RCS Prime ProService";
+export const SITE_NAME = "RCS Prime Service";
 export const TWITTER_HANDLE = "@rcsprimepro";
 export const DEFAULT_LOCALE = "pt_BR";
-export const THEME_COLOR = "#D94E28";
+export const THEME_COLOR = "#4A7C66";
 export const OG_IMAGE = `${SITE_URL}/og-image.jpg`;
 export const OG_IMAGE_WIDTH = "1200";
 export const OG_IMAGE_HEIGHT = "630";
@@ -147,7 +147,7 @@ export const softwareApplicationJsonLd = {
   "@type": "LocalBusiness",
   name: SITE_NAME,
   description:
-    "Encontre profissionais de confiança na sua região com RCS Prime ProService: pedreiros, eletricistas, encanadores, pintores e muito mais.",
+    "Encontre profissionais de confiança na sua região com RCS Prime Service: pedreiros, eletricistas, encanadores, pintores e muito mais.",
   url: SITE_URL,
   areaServed: "BR",
   priceRange: "$$",

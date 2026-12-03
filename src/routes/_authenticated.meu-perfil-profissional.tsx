@@ -6,7 +6,13 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Loader2, Upload, Trash2 } from "lucide-react";
 import { MapEmbed, extractMapSrc } from "@/components/MapEmbed";
@@ -45,8 +51,17 @@ function ProPerfilPage() {
   const [removingAvatar, setRemovingAvatar] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [form, setForm] = useState({
-    display_name: "", headline: "", bio: "", category_id: "", city: "", state: "",
-    whatsapp: "", avatar_url: "", years_experience: "", accepting_clients: true, is_online: false,
+    display_name: "",
+    headline: "",
+    bio: "",
+    category_id: "",
+    city: "",
+    state: "",
+    whatsapp: "",
+    avatar_url: "",
+    years_experience: "",
+    accepting_clients: true,
+    is_online: false,
     map_embed_url: "",
   });
 
@@ -134,7 +149,10 @@ function ProPerfilPage() {
   }, []);
 
   const submit = async () => {
-    if (!form.display_name.trim()) { toast.error("Nome é obrigatório"); return; }
+    if (!form.display_name.trim()) {
+      toast.error("Nome é obrigatório");
+      return;
+    }
     setSaving(true);
     const res = await callFn<Professional>("professionals-upsert", {
       ...form,
@@ -142,38 +160,102 @@ function ProPerfilPage() {
       category_id: form.category_id || null,
     });
     setSaving(false);
-    if (res.error) { toast.error(res.error); return; }
+    if (res.error) {
+      toast.error(res.error);
+      return;
+    }
     toast.success("Perfil profissional salvo!");
     await Promise.all([refreshMe(), refreshProfile()]);
     if (res.data?.id) navigate({ to: "/profissional/$id", params: { id: res.data.id } });
   };
 
-  if (loading) return <div className="p-8"><div className="h-8 w-8 animate-spin rounded-full border-2 border-primary border-t-transparent" /></div>;
+  if (loading)
+    return (
+      <div className="p-8">
+        <div className="h-8 w-8 animate-spin rounded-full border-2 border-primary border-t-transparent" />
+      </div>
+    );
 
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-8">
       <h1 className="text-2xl font-bold">Meu perfil profissional</h1>
-      <p className="mt-1 text-sm text-muted-foreground">Estes dados aparecem para clientes que buscam profissionais.</p>
+      <p className="mt-1 text-sm text-muted-foreground">
+        Estes dados aparecem para clientes que buscam profissionais.
+      </p>
 
       <Card className="mt-6 space-y-4 p-6">
-        <div><Label>Nome de exibição *</Label><Input value={form.display_name} onChange={(e) => setForm({ ...form, display_name: e.target.value })} /></div>
-        <div><Label>Headline (1 linha)</Label><Input value={form.headline} onChange={(e) => setForm({ ...form, headline: e.target.value })} placeholder="Ex: Eletricista residencial 24h" /></div>
-        <div><Label>Sobre você</Label><Textarea rows={4} value={form.bio} onChange={(e) => setForm({ ...form, bio: e.target.value })} /></div>
+        <div>
+          <Label>Nome de exibição *</Label>
+          <Input
+            value={form.display_name}
+            onChange={(e) => setForm({ ...form, display_name: e.target.value })}
+          />
+        </div>
+        <div>
+          <Label>Título curto (1 linha)</Label>
+          <Input
+            value={form.headline}
+            onChange={(e) => setForm({ ...form, headline: e.target.value })}
+            placeholder="Ex: Eletricista residencial 24h"
+          />
+        </div>
+        <div>
+          <Label>Sobre você</Label>
+          <Textarea
+            rows={4}
+            value={form.bio}
+            onChange={(e) => setForm({ ...form, bio: e.target.value })}
+          />
+        </div>
         <div className="grid gap-4 sm:grid-cols-2">
           <div>
             <Label>Categoria</Label>
-            <Select value={form.category_id || "none"} onValueChange={(v) => setForm({ ...form, category_id: v === "none" ? "" : v })}>
-              <SelectTrigger><SelectValue placeholder="Selecione" /></SelectTrigger>
+            <Select
+              value={form.category_id || "none"}
+              onValueChange={(v) => setForm({ ...form, category_id: v === "none" ? "" : v })}
+            >
+              <SelectTrigger>
+                <SelectValue placeholder="Selecione" />
+              </SelectTrigger>
               <SelectContent>
                 <SelectItem value="none">Sem categoria</SelectItem>
-                {categories.map((c) => <SelectItem key={c.id} value={c.id}>{c.name}</SelectItem>)}
+                {categories.map((c) => (
+                  <SelectItem key={c.id} value={c.id}>
+                    {c.name}
+                  </SelectItem>
+                ))}
               </SelectContent>
             </Select>
           </div>
-          <div><Label>Anos de experiência</Label><Input type="number" min="0" value={form.years_experience} onChange={(e) => setForm({ ...form, years_experience: e.target.value })} /></div>
-          <div><Label>Cidade</Label><Input value={form.city} onChange={(e) => setForm({ ...form, city: e.target.value })} /></div>
-          <div><Label>Estado (UF)</Label><Input maxLength={2} value={form.state} onChange={(e) => setForm({ ...form, state: e.target.value.toUpperCase() })} /></div>
-          <div><Label>WhatsApp</Label><Input value={form.whatsapp} onChange={(e) => setForm({ ...form, whatsapp: e.target.value })} placeholder="(11) 99999-9999" /></div>
+          <div>
+            <Label>Anos de experiência</Label>
+            <Input
+              type="number"
+              min="0"
+              value={form.years_experience}
+              onChange={(e) => setForm({ ...form, years_experience: e.target.value })}
+            />
+          </div>
+          <div>
+            <Label>Cidade</Label>
+            <Input value={form.city} onChange={(e) => setForm({ ...form, city: e.target.value })} />
+          </div>
+          <div>
+            <Label>Estado (UF)</Label>
+            <Input
+              maxLength={2}
+              value={form.state}
+              onChange={(e) => setForm({ ...form, state: e.target.value.toUpperCase() })}
+            />
+          </div>
+          <div>
+            <Label>WhatsApp</Label>
+            <Input
+              value={form.whatsapp}
+              onChange={(e) => setForm({ ...form, whatsapp: e.target.value })}
+              placeholder="(11) 99999-9999"
+            />
+          </div>
         </div>
 
         <div className="rounded-lg border border-border p-4">
@@ -181,9 +263,15 @@ function ProPerfilPage() {
           <div className="mt-3 flex flex-col gap-4 sm:flex-row sm:items-center">
             <Avatar className="h-20 w-20">
               {form.avatar_url ? (
-                <AvatarImage src={form.avatar_url} alt={form.display_name || "Avatar"} className="object-cover" />
+                <AvatarImage
+                  src={form.avatar_url}
+                  alt={form.display_name || "Avatar"}
+                  className="object-cover"
+                />
               ) : null}
-              <AvatarFallback>{(form.display_name || "?").slice(0, 2).toUpperCase()}</AvatarFallback>
+              <AvatarFallback>
+                {(form.display_name || "?").slice(0, 2).toUpperCase()}
+              </AvatarFallback>
             </Avatar>
             <div className="flex flex-1 flex-col gap-3">
               <div className="flex flex-wrap gap-2">
@@ -241,7 +329,9 @@ function ProPerfilPage() {
         <div className="rounded-lg border border-border p-4">
           <Label>Localização no mapa (Google Maps)</Label>
           <p className="mt-1 text-xs text-muted-foreground">
-            No Google Maps abra o local desejado, clique em <strong>Compartilhar → Incorporar um mapa</strong> e cole aqui o código <code>&lt;iframe&gt;</code> inteiro ou apenas o link <code>src</code>.
+            No Google Maps abra o local desejado, clique em{" "}
+            <strong>Compartilhar → Incorporar um mapa</strong> e cole aqui o código{" "}
+            <code>&lt;iframe&gt;</code> inteiro ou apenas o link <code>src</code>.
           </p>
           <Textarea
             rows={3}
@@ -257,20 +347,35 @@ function ProPerfilPage() {
               </div>
             ) : (
               <p className="mt-2 text-xs text-destructive">
-                URL inválida. Cole o código de incorporação do Google Maps (iframe ou link <code>src</code>).
+                URL inválida. Cole o código de incorporação do Google Maps (iframe ou link{" "}
+                <code>src</code>).
               </p>
             ))}
         </div>
         <div className="flex items-center justify-between rounded-lg border border-border p-3">
-          <div><p className="font-medium">Aceitando clientes</p><p className="text-xs text-muted-foreground">Aparece nos resultados de busca</p></div>
-          <Switch checked={form.accepting_clients} onCheckedChange={(v) => setForm({ ...form, accepting_clients: v })} />
+          <div>
+            <p className="font-medium">Aceitando clientes</p>
+            <p className="text-xs text-muted-foreground">Aparece nos resultados de busca</p>
+          </div>
+          <Switch
+            checked={form.accepting_clients}
+            onCheckedChange={(v) => setForm({ ...form, accepting_clients: v })}
+          />
         </div>
         <div className="flex items-center justify-between rounded-lg border border-border p-3">
-          <div><p className="font-medium">Online agora</p><p className="text-xs text-muted-foreground">Mostra um indicador verde no perfil</p></div>
-          <Switch checked={form.is_online} onCheckedChange={(v) => setForm({ ...form, is_online: v })} />
+          <div>
+            <p className="font-medium">Online agora</p>
+            <p className="text-xs text-muted-foreground">Mostra um indicador verde no perfil</p>
+          </div>
+          <Switch
+            checked={form.is_online}
+            onCheckedChange={(v) => setForm({ ...form, is_online: v })}
+          />
         </div>
         <div className="flex justify-end gap-2 pt-2">
-          <Button onClick={submit} disabled={saving}>{saving ? "Salvando…" : "Salvar perfil"}</Button>
+          <Button onClick={submit} disabled={saving}>
+            {saving ? "Salvando…" : "Salvar perfil"}
+          </Button>
         </div>
       </Card>
     </div>

@@ -179,7 +179,7 @@ export function AppSidebar() {
               <span className="truncate text-sm font-semibold text-sidebar-foreground">
                 {companyName}
               </span>
-              <span className="text-xs text-sidebar-foreground/60">{t("nav.panel")}</span>
+              <span className="text-xs text-muted-foreground">{t("nav.panel")}</span>
             </div>
           )}
         </Link>
@@ -235,13 +235,13 @@ export function AppSidebar() {
                   {displayName}
                 </p>
                 <div className="mt-0.5 flex items-center gap-1.5">
-                  <span className="text-[10px] uppercase tracking-wide text-sidebar-foreground/60">
+                  <span className="text-[10px] uppercase tracking-wide text-muted-foreground">
                     {t("admin.users.role.owner")}
                   </span>
                   {isGlobalAdmin && (
                     <Badge
                       variant="outline"
-                      className="h-4 border-primary/40 bg-primary/15 px-1.5 text-[9px] uppercase tracking-wide text-primary"
+                      className="h-4 border-primary/30 bg-primary-soft px-1.5 text-[9px] uppercase tracking-wide text-primary"
                     >
                       {t("admin.users.role.admin")}
                     </Badge>

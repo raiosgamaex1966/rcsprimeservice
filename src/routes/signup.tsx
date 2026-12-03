@@ -23,7 +23,7 @@ import { Loader2 } from "lucide-react";
 export const Route = createFileRoute("/signup")({
   head: () => ({
     ...buildSeo({
-      title: "Criar conta grátis — RCS Prime ProService",
+      title: "Criar conta grátis — RCS Prime Service",
       description:
         "Cadastre-se em menos de 1 minuto. Contrate profissionais verificados ou ofereça seus serviços e receba pedidos de orçamento direto pelo WhatsApp.",
       path: "/signup",

@@ -23,7 +23,7 @@ import { translateError } from "@/lib/errors";
 export const Route = createFileRoute("/login")({
   head: () => ({
     ...buildSeo({
-      title: "Entrar — RCS Prime ProService",
+      title: "Entrar — RCS Prime Service",
       description:
         "Acesse sua conta para contratar profissionais ou receber pedidos de orçamento. Pedreiros, eletricistas, encanadores e mais — perto de você.",
       path: "/login",

@@ -13,7 +13,7 @@ import { useAuth } from "@/auth/AuthProvider";
 import { useTheme } from "@/components/theme/ThemeProvider";
 import { applyBrandColor } from "@/lib/color";
 
-export const DEFAULT_PRODUCT_NAME = "RCS Prime ProService";
+export const DEFAULT_PRODUCT_NAME = "RCS Prime Service";
 
 export type Branding = {
   // Already resolved with fallback applied — never null after loaded=true

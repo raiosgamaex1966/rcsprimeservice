@@ -34,7 +34,7 @@ import { translateError } from "@/lib/errors";
 import { buildSeo } from "@/lib/seo";
 
 const seo = buildSeo({
-  title: "Cadastro de cliente — RCS Prime ProService",
+  title: "Cadastro de cliente — RCS Prime Service",
   description: "Cadastro de cliente com preenchimento automático via CEP e seleção de estado/cidade.",
   path: "/_authenticated/cadastro-cliente",
 });

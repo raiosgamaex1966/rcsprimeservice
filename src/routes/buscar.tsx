@@ -19,9 +19,9 @@ import { breadcrumbJsonLd, buildSeo } from "@/lib/seo";
 import { getCategoryIcon } from "@/lib/category-icons";
 
 const seo = buildSeo({
-  title: "Buscar profissionais — RCS Prime ProService",
+  title: "Buscar profissionais — RCS Prime Service",
   description:
-    "Encontre profissionais por categoria, cidade e estado. Pedreiros, eletricistas, encanadores, pintores e serviços verificados no RCS Prime ProService.",
+    "Encontre profissionais por categoria, cidade e estado. Pedreiros, eletricistas, encanadores, pintores e serviços verificados no RCS Prime Service.",
   path: "/buscar",
 });
 

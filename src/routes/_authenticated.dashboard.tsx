@@ -353,49 +353,30 @@ function ProfessionalDashboard() {
   return (
     <>
       <div className="grid gap-4 sm:grid-cols-3">
-        <Card
-          className="border-0 p-5 text-primary-foreground shadow-[var(--shadow-md)]"
-          style={{ background: "var(--gradient-brand)" }}
-        >
-          <div className="flex items-center justify-between">
+        <Card className="p-5">
+          <div className="flex items-center gap-3">
+            <Mail className="h-5 w-5 text-primary" />
             <div>
-              <p className="text-xs font-medium uppercase tracking-wider text-primary-foreground/80">
-                Perfil público
-              </p>
-              <p className="mt-1 text-2xl font-bold tabular-nums">{pro ? "Ativo" : "Pendente"}</p>
-            </div>
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-white/15">
-              <Mail className="h-5 w-5" />
+              <p className="text-2xl font-bold">{pro ? "✓" : "—"}</p>
+              <p className="text-xs text-muted-foreground">Perfil ativo</p>
             </div>
           </div>
         </Card>
-        <Card className="p-5 shadow-[var(--shadow-sm)]">
-          <div className="flex items-center justify-between">
+        <Card className="p-5">
+          <div className="flex items-center gap-3">
+            <Briefcase className="h-5 w-5 text-primary" />
             <div>
-              <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
-                Em destaque
-              </p>
-              <p className="mt-1 text-2xl font-bold tabular-nums">
-                {pro?.is_featured ? "Sim" : "Não"}
-              </p>
-            </div>
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary-soft text-primary">
-              <Briefcase className="h-5 w-5" />
+              <p className="text-2xl font-bold">{pro?.is_featured ? "Sim" : "Não"}</p>
+              <p className="text-xs text-muted-foreground">Em destaque</p>
             </div>
           </div>
         </Card>
-        <Card className="p-5 shadow-[var(--shadow-sm)]">
-          <div className="flex items-center justify-between">
+        <Card className="p-5">
+          <div className="flex items-center gap-3">
+            <Users className="h-5 w-5 text-primary" />
             <div>
-              <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
-                Avaliação média
-              </p>
-              <p className="mt-1 text-2xl font-bold tabular-nums">
-                {pro?.rating_avg ? pro.rating_avg.toFixed(1) : "—"}
-              </p>
-            </div>
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary-soft text-primary">
-              <Star className="h-5 w-5" />
+              <p className="text-2xl font-bold">{pro?.rating_avg?.toFixed(1) ?? "—"}</p>
+              <p className="text-xs text-muted-foreground">Avaliação média</p>
             </div>
           </div>
         </Card>
@@ -424,7 +405,7 @@ function ProfessionalDashboard() {
         ) : (
           <div>
             <p className="font-medium">{pro.display_name}</p>
-            <p className="text-sm text-muted-foreground">{pro.headline ?? "Sem headline"}</p>
+            <p className="text-sm text-muted-foreground">{pro.headline ?? "Sem título curto"}</p>
             <Link
               to="/profissional/$id"
               params={{ id: pro.id }}
@@ -532,7 +513,7 @@ function ProQuoteRow({
         {quote.client_phone && (
           <a
             href={`https://wa.me/${quote.client_phone.replace(/\D/g, "")}?text=${encodeURIComponent(
-              `Olá ${quote.client_name}, tudo bem? Sou o profissional do *RCS Prime ProService* respondendo à sua solicitação de orçamento:\n\n` +
+              `Olá ${quote.client_name}, tudo bem? Sou o profissional do *RCS Prime Service* respondendo à sua solicitação de orçamento:\n\n` +
                 `> _"${quote.message}"_\n\n` +
                 `Estou à disposição para te passar os valores e agendar o serviço!`,
             )}`}
